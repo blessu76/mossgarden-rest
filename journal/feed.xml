@@ -4,10 +4,35 @@
 <id>https://mossgarden.ipe.rest/journal/</id>
 <title>Production journal — Moss Garden</title>
 <subtitle>One short story a day about how Moss Garden is made.</subtitle>
-<updated>2026-11-21T17:00:00+09:00</updated>
+<updated>2026-11-22T15:00:00+09:00</updated>
 <link rel="self" type="application/atom+xml" href="https://mossgarden.ipe.rest/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/"/>
 <author><name>ipe()</name></author>
+<entry>
+<id>https://mossgarden.ipe.rest/journal/garden-postcard/</id>
+<title>Save your garden as a postcard</title>
+<link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/garden-postcard/"/>
+<published>2026-11-22T15:00:00+09:00</published>
+<updated>2026-11-22T15:00:00+09:00</updated>
+<summary>Tap the camera button on the garden screen to turn the garden picture into a 4:5 postcard. You can save it to Photos or share it.</summary>
+<content type="html">&lt;p&gt;When you want to keep your garden as a single picture, use a postcard. Tap the camera button on the garden screen to open a preview, then save it to Photos or share it to another app.&lt;/p&gt;
+&lt;h2&gt;Only the garden picture is included&lt;/h2&gt;
+&lt;p&gt;The postcard holds only the garden picture. The top menu, season chips, and hint text do not appear on it. The garden picture is cropped to a square from the center and fitted into the photo area of the postcard.&lt;/p&gt;
+&lt;h2&gt;What the postcard shows&lt;/h2&gt;
+&lt;p&gt;Under the picture you will see the app name, the season, how many years the garden has been running, and the date you saved it. A small season stamp is printed on the right. The text follows your language.&lt;/p&gt;
+&lt;p&gt;If you have set a nickname, you can choose whether to include it. Turn off the nickname switch and the postcard is drawn again without the nickname line.&lt;/p&gt;
+&lt;h2&gt;What is not included&lt;/h2&gt;
+&lt;p&gt;Dew, tap count, time of day, and location are not on the postcard. The file name is made only from the date and time.&lt;/p&gt;
+&lt;h2&gt;Permission is asked only when saving&lt;/h2&gt;
+&lt;p&gt;The app asks for permission only when you save to Photos. It does not ask to read your photos, only to add to them. If you decline, a short notice appears, and you can keep playing the garden as before.&lt;/p&gt;
+&lt;h2&gt;Common questions&lt;/h2&gt;
+&lt;h3&gt;Where is the postcard saved?&lt;/h3&gt;
+&lt;p&gt;It is saved to Photos. Sharing opens the system share sheet.&lt;/p&gt;
+&lt;h3&gt;Does the postcard always include a nickname?&lt;/h3&gt;
+&lt;p&gt;No. You can choose, and turning it off removes it from the postcard.&lt;/p&gt;
+&lt;h3&gt;What kind of game is Moss Garden?&lt;/h3&gt;
+&lt;p&gt;Moss Garden is an idle game for iOS. You plant and grow plants in a garden, and collect dew as you go.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://mossgarden.ipe.rest/journal/ipad-garden/</id>
 <title>On an iPad, the garden looks bigger</title>
