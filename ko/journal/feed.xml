@@ -4,10 +4,34 @@
 <id>https://mossgarden.ipe.rest/ko/journal/</id>
 <title>제작 저널 — 이끼정원 (Moss Garden)</title>
 <subtitle>이끼정원을 만드는 이야기를 하루에 한 편씩 올립니다.</subtitle>
-<updated>2026-11-22T15:00:00+09:00</updated>
+<updated>2026-12-05T15:54:00+09:00</updated>
 <link rel="self" type="application/atom+xml" href="https://mossgarden.ipe.rest/ko/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/ko/journal/"/>
 <author><name>ipe()</name></author>
+<entry>
+<id>https://mossgarden.ipe.rest/ko/journal/garden-sounds/</id>
+<title>정원에서 바람과 빗소리가 들립니다</title>
+<link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/ko/journal/garden-sounds/"/>
+<published>2026-12-05T15:54:00+09:00</published>
+<updated>2026-12-05T15:54:00+09:00</updated>
+<summary>이끼정원은 날씨와 시간에 맞춰 바람, 빗소리, 풀벌레와 새소리를 냅니다. 손님이 올 때도 소리가 나고, 설정에서 끄거나 크기를 맞출 수 있습니다.</summary>
+<content type="html">&lt;p&gt;정원이 조용한 낮에는 가끔 새가 지저귀고, 바람이 불면 바람 소리가 커집니다. 비 오는 정원을 보고 싶을 때는 빗소리도 잠시 들어 보세요. 조용히 감상하고 싶다면 설정에서 소리를 끌 수 있습니다.&lt;/p&gt;
+&lt;h2&gt;날씨에 따라 소리가 달라집니다&lt;/h2&gt;
+&lt;p&gt;바람이 약하면 잔잔한 소리가 나고, 바람이 세지면 소리도 커집니다. 비가 내리면 빗소리가 들리고, 비가 굵어질수록 소리도 커집니다. 태풍이 지나갈 때는 바람과 비 소리가 서서히 커졌다가 잦아듭니다.&lt;/p&gt;
+&lt;h2&gt;낮에는 새, 밤에는 풀벌레&lt;/h2&gt;
+&lt;p&gt;바람이 잔잔하고 비가 없는 낮에는 가끔 짧은 새소리가 들립니다. 겨울을 제외한 계절에는 날씨가 잠잠한 밤에 풀벌레 소리가 깔립니다. 번개가 치면 천둥 소리가 울립니다.&lt;/p&gt;
+&lt;h2&gt;손님이 오면 그 소리가 납니다&lt;/h2&gt;
+&lt;p&gt;참새, 박새, 제비, 다람쥐처럼 정원에 찾아온 손님은 저마다 다른 소리를 냅니다. 연못의 물고기가 뛰면 첨벙 소리가 납니다. 나비가 찾아올 때는 짧은 방문 알림음이 들립니다.&lt;/p&gt;
+&lt;h2&gt;소리는 설정에서 조절합니다&lt;/h2&gt;
+&lt;p&gt;설정에서 「자연의 소리」를 끄거나 켜 둔 채 「소리 크기」를 조절할 수 있습니다. 정원 화면을 벗어나거나 앱을 백그라운드로 보내면 배경 소리가 멈춥니다. iPhone을 무음 모드로 바꾸면 정원 소리도 조용해집니다.&lt;/p&gt;
+&lt;h2&gt;자주 묻는 질문&lt;/h2&gt;
+&lt;h3&gt;소리는 어디서 왔나요?&lt;/h3&gt;
+&lt;p&gt;이끼정원을 위해 직접 만든 소리입니다.&lt;/p&gt;
+&lt;h3&gt;소리를 끄면 정원도 달라지나요?&lt;/h3&gt;
+&lt;p&gt;소리를 꺼도 식물은 자라고 이슬은 계속 모입니다.&lt;/p&gt;
+&lt;h3&gt;이끼정원은 어떤 게임인가요?&lt;/h3&gt;
+&lt;p&gt;이끼정원은 iOS용 방치형 게임입니다. 식물을 심고 키우면서 이슬을 모으는 정원 게임입니다.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://mossgarden.ipe.rest/ko/journal/garden-postcard/</id>
 <title>정원을 엽서 한 장으로 저장합니다</title>

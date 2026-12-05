@@ -4,10 +4,34 @@
 <id>https://mossgarden.ipe.rest/journal/</id>
 <title>Production journal — Moss Garden</title>
 <subtitle>One short story a day about how Moss Garden is made.</subtitle>
-<updated>2026-11-22T15:00:00+09:00</updated>
+<updated>2026-12-05T15:54:00+09:00</updated>
 <link rel="self" type="application/atom+xml" href="https://mossgarden.ipe.rest/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/"/>
 <author><name>ipe()</name></author>
+<entry>
+<id>https://mossgarden.ipe.rest/journal/garden-sounds/</id>
+<title>Wind and rain sounds in the garden</title>
+<link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/garden-sounds/"/>
+<published>2026-12-05T15:54:00+09:00</published>
+<updated>2026-12-05T15:54:00+09:00</updated>
+<summary>Moss Garden plays wind, rain, crickets and birdsong that match the weather and time of day, plus sounds when guests arrive. You can turn them off or adjust the volume in Settings.</summary>
+<content type="html">&lt;p&gt;On a calm day, you might hear a bird chirp. When the wind picks up or rain starts to fall, the sound changes with the garden. If you’d like to watch in silence, you can turn the sound off.&lt;/p&gt;
+&lt;h2&gt;Sound follows the weather&lt;/h2&gt;
+&lt;p&gt;When the wind is light, the sound is soft. When the wind picks up, the sound gets louder. When it rains, you hear rain, and the sound grows as the rain gets heavier. When a typhoon passes, the wind and rain sounds swell slowly and then fade.&lt;/p&gt;
+&lt;h2&gt;Birds by day, crickets at night&lt;/h2&gt;
+&lt;p&gt;On days with little wind and no rain, you’ll sometimes hear a short burst of birdsong. On calm, dry nights outside winter, crickets chirp in the background. When lightning flashes, you can hear thunder.&lt;/p&gt;
+&lt;h2&gt;Guests make their own sounds&lt;/h2&gt;
+&lt;p&gt;Visiting birds and squirrels have their own calls. In the pond, a fish leaps with a splash. A butterfly’s arrival plays a short visitor chime.&lt;/p&gt;
+&lt;h2&gt;Adjust the sound in Settings&lt;/h2&gt;
+&lt;p&gt;Turn Nature sounds off in Settings, or leave them on and adjust the volume. The garden’s background sounds stop when you leave the garden screen or put the app in the background. The sounds also follow your iPhone’s Silent mode.&lt;/p&gt;
+&lt;h2&gt;Frequently asked questions&lt;/h2&gt;
+&lt;h3&gt;Where do the sounds come from?&lt;/h3&gt;
+&lt;p&gt;We made the sounds for Moss Garden.&lt;/p&gt;
+&lt;h3&gt;Does the garden change if I turn the sound off?&lt;/h3&gt;
+&lt;p&gt;Your plants keep growing and collecting dew with the sound off.&lt;/p&gt;
+&lt;h3&gt;What kind of game is Moss Garden?&lt;/h3&gt;
+&lt;p&gt;Moss Garden is an idle game for iOS. You plant and grow plants and collect dew in your garden.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://mossgarden.ipe.rest/journal/garden-postcard/</id>
 <title>Save your garden as a postcard</title>
