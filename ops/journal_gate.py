@@ -5,6 +5,8 @@ State file (MOSSGARDEN_SLOT_FILE, default ~/.ipe/queue/mossgarden/slot.json):
   {"date": "YYYY-MM-DD", "time": "HH:MM", "prev_date": ..., "prev_time": ..., "published": true|false}
 A new day draws a new time in 12:00-17:59 whose hour differs from yesterday's hour (the old date/time move to prev_*, published=false).
 Once now >= time and not published, publish_daily.sh runs; success (pushed / nothing to publish) sets published=true, anything else retries next tick.
+A run that pushed but whose Pages deploy is still down ends with "pending-live <slug>" (or a "FAILED —" line): that is NOT a done day — the slot
+stays published=false so the next tick re-checks the live site only (publish_daily.sh's pending branch) instead of moving on to another day.
 Test hooks: MOSSGARDEN_NOW="YYYY-MM-DD HH:MM", MOSSGARDEN_PUBLISH_CMD (default: bash <ops>/publish_daily.sh), MOSSGARDEN_SEED (int: reproducible draw).
 """
 import datetime as dt
@@ -18,7 +20,12 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 LAST_TICK = "18:45"          # after this the gate does nothing (a failed day is skipped, not retried at night)
-DONE_RE = re.compile(r"publish_daily: (pushed \S+|nothing to publish)")
+# A day is done only when publish_daily.sh printed its final "pushed <slug>" (or there was nothing to publish), or closed a pending-live slot
+# with "deployed <slug>". A still-open slot ends with "pending-live <slug> (dispatch N/M)" or "FAILED — ..."; neither may close it, so the slot
+# stays open for the next tick's live re-check. The failure lines are checked explicitly (belt and suspenders): a stray "pushed"/"deployed"
+# elsewhere cannot close a slot that ended pending/failed. Match the terminal dispatch counter, including for slugs "slot" and "slot-*".
+DONE_RE = re.compile(r"publish_daily: (pushed \S+|deployed \S+|nothing to publish)")
+NOT_DONE_RE = re.compile(r"publish_daily: (pending-live \S+ \(dispatch [0-9]+/[0-9]+\)|FAILED\b)")
 
 
 def now_kst():
@@ -73,8 +80,9 @@ def main():
         return 0
     cmd = os.environ.get("MOSSGARDEN_PUBLISH_CMD") or "bash %s/publish_daily.sh" % HERE
     r = subprocess.run(cmd, shell=True, capture_output=True, text=True)
-    sys.stdout.write(r.stdout + r.stderr)
-    if r.returncode == 0 and DONE_RE.search(r.stdout + r.stderr):
+    out = r.stdout + r.stderr
+    sys.stdout.write(out)
+    if r.returncode == 0 and DONE_RE.search(out) and not NOT_DONE_RE.search(out):
         st["published"] = True
         save(path, st)
         log("published — slot done for %s" % today, now)
