@@ -4,10 +4,34 @@
 <id>https://mossgarden.ipe.rest/journal/</id>
 <title>Production journal — Moss Garden</title>
 <subtitle>One short story a day about how Moss Garden is made.</subtitle>
-<updated>2026-12-06T17:07:00+09:00</updated>
+<updated>2026-12-07T14:11:00+09:00</updated>
 <link rel="self" type="application/atom+xml" href="https://mossgarden.ipe.rest/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/"/>
 <author><name>ipe()</name></author>
+<entry>
+<id>https://mossgarden.ipe.rest/journal/garden-tidy/</id>
+<title>Rearrange plants with the Tidy button</title>
+<link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/garden-tidy/"/>
+<published>2026-12-07T14:11:00+09:00</published>
+<updated>2026-12-07T14:11:00+09:00</updated>
+<summary>Use the Tidy button on the garden screen to group plants by kind, plant them in rows, or scatter them naturally. If you change your mind, you can undo to the previous layout.</summary>
+<content type="html">&lt;p&gt;Open Tidy on the garden screen and try grouping the moss or lining the trees up in rows. You can arrange the whole patch in one go.&lt;/p&gt;
+&lt;h2&gt;The Tidy button is at the bottom right of the garden screen&lt;/h2&gt;
+&lt;p&gt;The Tidy button sits at the bottom right of the garden picture, just above the shop button. Press it to choose one of four layouts.&lt;/p&gt;
+&lt;h2&gt;Four layouts&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Natural&lt;/strong&gt; puts the plants back in their default scattered positions.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Group by kind&lt;/strong&gt; gathers plants of the same kind together. Tall trees go at the back and moss at the front. When there’s a pond, waterside plants gather in it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Plant in rows&lt;/strong&gt; lines up plants by kind like furrows in a field. When there’s a pond, waterside plants form rows in it and the other rows go around it.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Scatter anew&lt;/strong&gt; makes a fresh scattered layout.&lt;/li&gt;&lt;/ul&gt;
+&lt;h2&gt;It saves right away, and you can undo&lt;/h2&gt;
+&lt;p&gt;The layout saves as soon as you pick it, and the plants glide to their new spots. If you change your mind, select Undo once to restore the previous layout. Your choice also carries over when you reopen the app or change seasons.&lt;/p&gt;
+&lt;h2&gt;Get a closer look at each kind&lt;/h2&gt;
+&lt;p&gt;If a little plant is hard to spot among the moss, try grouping by kind. The same layout also brings your waterside plants together so you can see them at a glance.&lt;/p&gt;
+&lt;h2&gt;Frequently asked questions&lt;/h2&gt;
+&lt;h3&gt;How do I get back to the default layout?&lt;/h3&gt;
+&lt;p&gt;Open Tidy and choose Natural.&lt;/p&gt;
+&lt;h3&gt;Can I see another scattered layout?&lt;/h3&gt;
+&lt;p&gt;Each time you select Scatter anew, the plants get a fresh layout.&lt;/p&gt;
+&lt;h3&gt;What kind of game is Moss Garden?&lt;/h3&gt;
+&lt;p&gt;Moss Garden is an idle game for iOS. You plant and grow plants and collect dew in your garden.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://mossgarden.ipe.rest/journal/tree-rings/</id>
 <title>Four season changes make one tree ring</title>
