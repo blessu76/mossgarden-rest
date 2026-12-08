@@ -4,10 +4,34 @@
 <id>https://mossgarden.ipe.rest/ko/journal/</id>
 <title>제작 저널 — 이끼정원 (Moss Garden)</title>
 <subtitle>이끼정원을 만드는 이야기를 하루에 한 편씩 올립니다.</subtitle>
-<updated>2026-12-07T14:11:00+09:00</updated>
+<updated>2026-12-08T13:15:00+09:00</updated>
 <link rel="self" type="application/atom+xml" href="https://mossgarden.ipe.rest/ko/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/ko/journal/"/>
 <author><name>ipe()</name></author>
+<entry>
+<id>https://mossgarden.ipe.rest/ko/journal/watering-the-garden/</id>
+<title>정원에 물을 주면 이슬이 모입니다</title>
+<link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/ko/journal/watering-the-garden/"/>
+<published>2026-12-08T13:15:00+09:00</published>
+<updated>2026-12-08T13:15:00+09:00</updated>
+<summary>정원 그림을 톡 누르면 물결과 함께 이슬이 더해집니다. 식물이 모으는 이슬에 물 주기로 얻은 이슬을 보탤 수 있습니다.</summary>
+<content type="html">&lt;p&gt;정원 그림을 가볍게 눌러 보세요. 손끝이 닿은 자리에 작은 물결이 퍼지고, 이번에 얻은 이슬이 숫자로 떠오릅니다.&lt;/p&gt;
+&lt;h2&gt;정원에 물 주기&lt;/h2&gt;
+&lt;p&gt;정원 화면에서 식물이 자라는 그림을 한 번 누르면 됩니다. 물결은 누른 곳에서 시작하니, 화면 위쪽의 이슬 숫자와 함께 보면 한 번에 얼마나 모였는지 알 수 있습니다.&lt;/p&gt;
+&lt;h2&gt;식물이 모으는 이슬&lt;/h2&gt;
+&lt;p&gt;심어 둔 식물은 시간이 지나면서 이슬을 모읍니다. 물을 줄 때 들어오는 이슬은 이렇게 쌓이는 양에 바로 보태집니다. 잠시 정원을 바라보다가 생각날 때 한 번씩 눌러도 좋습니다.&lt;/p&gt;
+&lt;h2&gt;정원이 자라면 한 번에 얻는 양도 늘어납니다&lt;/h2&gt;
+&lt;p&gt;심은 식물이 늘면 물을 줄 때 얻는 이슬도 늘어납니다. 씨앗과 나이테로 얻은 보너스도 물 주기에 적용됩니다.&lt;/p&gt;
+&lt;h2&gt;모은 이슬 쓰기&lt;/h2&gt;
+&lt;p&gt;물을 주며 모은 이슬은 화면 위쪽의 잔액에 들어갑니다. 식물 목록에서 키우고 싶은 식물의 값을 보고, 이슬이 모이면 한 그루 더 심어 보세요.&lt;/p&gt;
+&lt;h2&gt;자주 묻는 질문&lt;/h2&gt;
+&lt;h3&gt;물을 주려면 식물을 정확히 눌러야 하나요?&lt;/h3&gt;
+&lt;p&gt;정원 그림의 빈 땅을 눌러도 물을 줄 수 있습니다.&lt;/p&gt;
+&lt;h3&gt;정원을 한 번 누르면 얻은 양을 어디서 보나요?&lt;/h3&gt;
+&lt;p&gt;누른 자리에 퍼지는 물결과 함께 이번에 받은 이슬이 표시됩니다.&lt;/p&gt;
+&lt;h3&gt;이끼정원은 어떤 게임인가요?&lt;/h3&gt;
+&lt;p&gt;이끼정원은 iOS용 방치형 게임입니다. 정원에 식물을 심고 키우면서 이슬을 모읍니다.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://mossgarden.ipe.rest/ko/journal/garden-tidy/</id>
 <title>정원 정리 버튼으로 식물 자리를 다시 정합니다</title>

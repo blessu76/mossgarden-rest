@@ -4,10 +4,34 @@
 <id>https://mossgarden.ipe.rest/journal/</id>
 <title>Production journal — Moss Garden</title>
 <subtitle>One short story a day about how Moss Garden is made.</subtitle>
-<updated>2026-12-07T14:11:00+09:00</updated>
+<updated>2026-12-08T13:15:00+09:00</updated>
 <link rel="self" type="application/atom+xml" href="https://mossgarden.ipe.rest/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/"/>
 <author><name>ipe()</name></author>
+<entry>
+<id>https://mossgarden.ipe.rest/journal/watering-the-garden/</id>
+<title>Water your garden to collect dew</title>
+<link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/watering-the-garden/"/>
+<published>2026-12-08T13:15:00+09:00</published>
+<updated>2026-12-08T13:15:00+09:00</updated>
+<summary>A tap on the garden sends out a ripple and adds dew to your total. Watering gives you a little extra alongside the dew your plants collect.</summary>
+<content type="html">&lt;p&gt;Give the garden a light tap. A ripple spreads from the spot you touched, and a small number shows how much dew you just collected.&lt;/p&gt;
+&lt;h2&gt;Where to tap&lt;/h2&gt;
+&lt;p&gt;Tap the garden picture where your plants grow. The ripple starts where you touched, and the dew counter at the top shows your running balance.&lt;/p&gt;
+&lt;h2&gt;Dew from your plants&lt;/h2&gt;
+&lt;p&gt;The plants you’ve put in the garden collect dew over time. Each time you water, the dew you earn goes straight into that balance. You can pause to watch the garden and water it whenever you feel like it.&lt;/p&gt;
+&lt;h2&gt;A growing garden gives more per tap&lt;/h2&gt;
+&lt;p&gt;As you plant more, you earn more dew when you water. The bonuses from seeds and tree rings apply to watering too.&lt;/p&gt;
+&lt;h2&gt;Spend the dew you collect&lt;/h2&gt;
+&lt;p&gt;The dew you earn from watering goes into the balance at the top of the screen. Check the plant list for the cost of something you’d like to grow, then plant another when you’ve saved enough.&lt;/p&gt;
+&lt;h2&gt;Common questions&lt;/h2&gt;
+&lt;h3&gt;Do I have to tap a plant to water?&lt;/h3&gt;
+&lt;p&gt;A tap on an empty patch of the garden picture works too.&lt;/p&gt;
+&lt;h3&gt;Where can I see how much dew I earned from one tap?&lt;/h3&gt;
+&lt;p&gt;Look for the number that appears with the ripple where you tapped.&lt;/p&gt;
+&lt;h3&gt;What kind of game is Moss Garden?&lt;/h3&gt;
+&lt;p&gt;Moss Garden is an idle game for iOS. Grow plants in your garden and collect dew as you go.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://mossgarden.ipe.rest/journal/garden-tidy/</id>
 <title>Rearrange plants with the Tidy button</title>
