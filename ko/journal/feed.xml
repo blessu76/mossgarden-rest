@@ -4,10 +4,34 @@
 <id>https://mossgarden.ipe.rest/ko/journal/</id>
 <title>제작 저널 — 이끼정원 (Moss Garden)</title>
 <subtitle>이끼정원을 만드는 이야기를 하루에 한 편씩 올립니다.</subtitle>
-<updated>2026-12-08T13:15:00+09:00</updated>
+<updated>2026-12-09T15:04:00+09:00</updated>
 <link rel="self" type="application/atom+xml" href="https://mossgarden.ipe.rest/ko/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/ko/journal/"/>
 <author><name>ipe()</name></author>
+<entry>
+<id>https://mossgarden.ipe.rest/ko/journal/plant-names/</id>
+<title>정원 식물에 이름을 붙입니다</title>
+<link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/ko/journal/plant-names/"/>
+<published>2026-12-09T15:04:00+09:00</published>
+<updated>2026-12-09T15:04:00+09:00</updated>
+<summary>식물 목록에서 키우는 종에 이름을 붙일 수 있습니다. 대표 그루를 고르면 그 종의 식물 한 그루가 정원 가운데에 놓입니다.</summary>
+<content type="html">&lt;p&gt;처음 심은 이끼에 이름을 붙여 보세요. 정원 화면에서 식물 목록을 열고 이미 심은 이끼의 줄을 누르면 이름을 쓰는 창이 열립니다.&lt;/p&gt;
+&lt;h2&gt;식물 목록에서 이름 저장하기&lt;/h2&gt;
+&lt;p&gt;이름을 적고 저장하면 식물 목록의 해당 줄에 새 이름이 표시됩니다. 같은 종을 여러 그루 키울 때는 그 종에 붙인 이름 하나를 함께 씁니다.&lt;/p&gt;
+&lt;h2&gt;정원 가운데에 대표 그루 놓기&lt;/h2&gt;
+&lt;p&gt;이름을 쓰는 창에서 대표 그루 옵션을 켜고 저장할 수 있습니다. 고른 종에서 한 그루가 정원 가운데로 옮겨지고, 이름을 정해 두었다면 그 아래에 작은 이름표가 나옵니다.&lt;/p&gt;
+&lt;h2&gt;다른 종을 대표로 고르기&lt;/h2&gt;
+&lt;p&gt;가운데에 놓을 종은 한 번에 하나를 고릅니다. 다른 종에서 대표 그루를 켜고 저장하면 가운데에 놓이는 그루도 바뀝니다.&lt;/p&gt;
+&lt;h2&gt;이름 다시 정하기&lt;/h2&gt;
+&lt;p&gt;식물 목록의 같은 줄을 누르면 이름을 다시 편집할 수 있습니다. 이름 칸을 비워 저장하면 목록에는 원래 식물 이름이 다시 나옵니다.&lt;/p&gt;
+&lt;h2&gt;자주 묻는 질문&lt;/h2&gt;
+&lt;h3&gt;이름을 붙여야 대표 그루를 고를 수 있나요?&lt;/h3&gt;
+&lt;p&gt;이름 칸을 비운 채 대표 그루를 고를 수 있습니다. 이때 가운데 그루에는 이름표가 표시되지 않습니다.&lt;/p&gt;
+&lt;h3&gt;식물을 아직 심지 않았는데 이름을 붙일 수 있나요?&lt;/h3&gt;
+&lt;p&gt;이름을 붙이려면 그 종을 한 그루 이상 심어야 합니다.&lt;/p&gt;
+&lt;h3&gt;이끼정원은 어떤 게임인가요?&lt;/h3&gt;
+&lt;p&gt;이끼정원은 iOS용 방치형 게임입니다. 정원에 식물을 심고 키우면서 이슬을 모읍니다.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://mossgarden.ipe.rest/ko/journal/watering-the-garden/</id>
 <title>정원에 물을 주면 이슬이 모입니다</title>

@@ -4,10 +4,34 @@
 <id>https://mossgarden.ipe.rest/journal/</id>
 <title>Production journal — Moss Garden</title>
 <subtitle>One short story a day about how Moss Garden is made.</subtitle>
-<updated>2026-12-08T13:15:00+09:00</updated>
+<updated>2026-12-09T15:04:00+09:00</updated>
 <link rel="self" type="application/atom+xml" href="https://mossgarden.ipe.rest/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/"/>
 <author><name>ipe()</name></author>
+<entry>
+<id>https://mossgarden.ipe.rest/journal/plant-names/</id>
+<title>Give a plant a name</title>
+<link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/plant-names/"/>
+<published>2026-12-09T15:04:00+09:00</published>
+<updated>2026-12-09T15:04:00+09:00</updated>
+<summary>Name a kind of plant you’re growing from the plant list. Pick a favorite to put one plant of that kind in the center of your garden.</summary>
+<content type="html">&lt;p&gt;Try naming the first moss you planted. Open the plant list on the garden screen and tap the row for moss. That opens a small window where you can type a name.&lt;/p&gt;
+&lt;h2&gt;Save a name from the plant list&lt;/h2&gt;
+&lt;p&gt;Type a name and save it to see it on that row of the list. If you grow several plants of the same kind, they share the name you gave that kind.&lt;/p&gt;
+&lt;h2&gt;Put a favorite in the center&lt;/h2&gt;
+&lt;p&gt;You can pick a favorite in the same window where you type a name. Once you save, one plant of that kind moves to the center. If you’ve given it a name, a small label appears below it.&lt;/p&gt;
+&lt;h2&gt;Choose a different favorite&lt;/h2&gt;
+&lt;p&gt;There’s room for one favorite kind at a time. Pick a favorite from a different row and save to change which plant sits in the center.&lt;/p&gt;
+&lt;h2&gt;Edit a name&lt;/h2&gt;
+&lt;p&gt;Tap the same row in the plant list to edit the name. Save with the field empty to see the plant’s original name in the list again.&lt;/p&gt;
+&lt;h2&gt;Common questions&lt;/h2&gt;
+&lt;h3&gt;Do I need to name a plant to make it my favorite?&lt;/h3&gt;
+&lt;p&gt;You can leave the name field empty and still choose a favorite. The plant in the center appears without a name label.&lt;/p&gt;
+&lt;h3&gt;Can I name a kind of plant I haven’t planted yet?&lt;/h3&gt;
+&lt;p&gt;Plant at least one of that kind before giving it a name.&lt;/p&gt;
+&lt;h3&gt;What kind of game is Moss Garden?&lt;/h3&gt;
+&lt;p&gt;Moss Garden is an idle game for iOS. Grow plants in your garden and collect dew as you go.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://mossgarden.ipe.rest/journal/watering-the-garden/</id>
 <title>Water your garden to collect dew</title>
