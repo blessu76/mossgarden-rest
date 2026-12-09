@@ -27,6 +27,23 @@ def git(*args, cwd, env=None):
     return r.stdout.strip()
 
 
+def create_publish_origin(origin, prepare_snapshot=None):
+    """Seed a local bare origin from HEAD's files without relying on checkout history."""
+    git("init", "-q", "--bare", "-b", "main", str(origin), cwd=origin.parent)
+    seed = origin.parent / "seed"
+    seed.mkdir()
+    with tempfile.TemporaryFile() as archive:
+        subprocess.run(["git", "archive", "HEAD"], cwd=REPO, stdout=archive, check=True)
+        archive.seek(0)
+        subprocess.run(["tar", "-x", "-C", str(seed)], stdin=archive, check=True)
+    if prepare_snapshot is not None:
+        prepare_snapshot(seed)
+    git("init", "-q", "-b", "main", cwd=seed)
+    git("add", "-A", cwd=seed)
+    git("commit", "-q", "-m", "seed", cwd=seed)
+    git("push", "-q", str(origin), "HEAD:refs/heads/main", cwd=seed)
+
+
 def seed_before_first_testflight(clone, today):
     """Use the real builder to prepare a temporary origin as it looked before the test day."""
     published_path = clone / "content" / "journal" / "published_at.json"
@@ -116,17 +133,7 @@ class PublishDaily(unittest.TestCase):
         self.tmp = Path(tempfile.mkdtemp())
         self.addCleanup(shutil.rmtree, self.tmp, True)
         self.origin = self.tmp / "origin.git"
-        git("init", "-q", "--bare", "-b", "main", str(self.origin), cwd=self.tmp)
-        # the committed state of this checkout is the "published" main
-        # (seeded from a fresh single-commit repo of HEAD's tree: pushing from a shallow CI checkout is rejected)
-        seed = self.tmp / "seed"
-        seed.mkdir()
-        subprocess.run(f"git archive HEAD | tar -x -C {seed}", shell=True, cwd=REPO, check=True)
-        self.seed_unbuilt_today(seed)
-        git("init", "-q", "-b", "main", cwd=seed)
-        git("add", "-A", cwd=seed)
-        git("commit", "-q", "-m", "seed", cwd=seed)
-        git("push", "-q", str(self.origin), "HEAD:refs/heads/main", cwd=seed)
+        create_publish_origin(self.origin, self.seed_unbuilt_today)
         self.clone = self.tmp / "ipe-publish" / "mossgarden-rest"
         git("clone", "-q", str(self.origin), str(self.clone), cwd=self.tmp)
         shutil.copytree(REPO / "vendor", self.clone / "vendor", dirs_exist_ok=True)
@@ -420,8 +427,7 @@ class PublishDailyLiveCheck(unittest.TestCase):
     def setUpClass(cls):
         cls.tmpl = Path(tempfile.mkdtemp(prefix="publish-live-template-"))
         cls.origin = cls.tmpl / "origin.git"
-        git("init", "-q", "--bare", "-b", "main", str(cls.origin), cwd=cls.tmpl)
-        git("push", "-q", str(cls.origin), "HEAD:refs/heads/main", cwd=REPO)
+        create_publish_origin(cls.origin)
         cls.tmpl_clone = cls.tmpl / "clone"
         git("clone", "-q", str(cls.origin), str(cls.tmpl_clone), cwd=cls.tmpl)
         shutil.copytree(REPO / "vendor", cls.tmpl_clone / "vendor", dirs_exist_ok=True)

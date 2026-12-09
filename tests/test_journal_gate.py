@@ -11,7 +11,7 @@ from pathlib import Path
 
 import helpers
 from helpers import REPO
-from test_publish_ops import seed_before_first_testflight
+from test_publish_ops import create_publish_origin, seed_before_first_testflight
 
 SCRIPT = REPO / "ops" / "journal_gate.py"
 OPS = REPO / "ops"
@@ -156,8 +156,7 @@ class GateRetriesLiveCheck(unittest.TestCase):
         self.tmp = Path(tempfile.mkdtemp(prefix="mossgarden-gate-"))
         self.addCleanup(shutil.rmtree, self.tmp, True)
         origin = self.tmp / "origin.git"
-        self.git("init", "-q", "--bare", "-b", "main", str(origin), cwd=self.tmp)
-        self.git("push", "-q", str(origin), "HEAD:refs/heads/main", cwd=REPO)
+        create_publish_origin(origin)
         self.clone = self.tmp / "ipe-publish" / "mossgarden-rest"
         self.git("clone", "-q", str(origin), str(self.clone), cwd=self.tmp)
         shutil.copytree(REPO / "vendor", self.clone / "vendor", dirs_exist_ok=True)
