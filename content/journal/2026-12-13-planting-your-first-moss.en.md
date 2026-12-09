@@ -1,6 +1,7 @@
 ---
 title: "How to plant your first moss"
 description: "Moss Garden starts you with a place for a small moss. The plant list shows what you can afford, and your first moss begins earning dew on its own."
+copy_review: iris 2026-12-10
 ---
 When the garden is empty at first, it can be hard to know where to start. Moss Garden begins with a single small moss. Open the plant list on the garden screen and the cheapest moss sits at the top.
 

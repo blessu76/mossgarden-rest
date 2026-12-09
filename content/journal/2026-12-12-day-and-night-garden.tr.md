@@ -1,6 +1,7 @@
 ---
 title: "Bahçenin ışığı saate göre değişir"
 description: "Moss Garden'daki bahçe resmi gün içinde ışık ve renk değiştirir. Sabah yumuşak, gece yıldızlar ve ay çıkar; seçmen gereken bir şey yok."
+copy_review: iris 2026-12-10
 ---
 Bahçe gün boyu aynı görünmez. Uygulamayı her açtığında Moss Garden, bahçe resminin ışığını ve rengini o anki saate göre ayarlar.
 

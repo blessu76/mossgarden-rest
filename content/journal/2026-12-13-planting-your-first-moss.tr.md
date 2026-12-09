@@ -1,6 +1,7 @@
 ---
 title: "İlk yosununu nasıl dikersin"
 description: "Moss Garden küçük bir yosunla başlar. Bitki listesi neyi alabileceğini gösterir ve ilk yosunun kendi başına çiy üretmeye başlar."
+copy_review: iris 2026-12-10
 ---
 Bahçe başlangıçta boşken nereden başlayacağını bilemeyebilirsin. Moss Garden tek bir küçük yosunla başlar. Bahçe ekranındaki bitki listesini aç; en ucuz yosun en üstte durur.
 

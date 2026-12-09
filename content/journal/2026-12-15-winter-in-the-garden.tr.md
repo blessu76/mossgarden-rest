@@ -1,12 +1,13 @@
 ---
 title: "Kış bahçesine kar yağar"
 description: "Kış gelince bahçenin renkleri kara ve kırağıya döner. Mevsimler bir turunu tamamlayıp ilkbahar dönünce bir yıl halkası oluşur ve bahçe baştan başlar."
+copy_review: iris 2026-12-10
 ---
 Bahçenin de mevsimleri var. İlkbahar, yaz ve sonbaharın ardından kış gelince bahçenin ışığı ve renkleri kara ve kırağıya kayar. Yazın koyu yeşillerinden farklı olarak kış bahçesi sakin ve soluk görünür.
 
 ## Kara ve kırağıya dönen renkler
 
-Kışın bitkilerin renkleri daha da solar ve bahçeye kar ile kırağı gibi bir doku yayılır. Mevsime uygun bitkiler yerleri doldurduğu için, yazın çiçek açan ağaçların durduğu yerde artık kışa uygun bitkiler dikilir. Yosun ve bambu gibi temel bitkiler mevsimler boyunca kalır.
+Kışın bitkilerin renkleri daha da solar ve bahçeye kar ile kırağı gibi bir doku yayılır. Mevsim Bahçesi paketiyle mevsime uygun bitkiler yerleri doldurur; yazın çiçek açan ağaçların durduğu yerde artık kışa uygun bitkiler dikilir. Yosun ve bambu gibi temel bitkiler mevsimler boyunca kalır.
 
 ## Kış bahçesinde de çiy birikir
 

@@ -1,12 +1,13 @@
 ---
 title: "Membaca biaya dan produksi di daftar tanaman"
 description: "Daftar tanaman menampilkan biaya setiap tanaman bersama embun yang dihasilkannya. Bandingkan kedua angka itu untuk memilih tanaman berikutnya."
+copy_review: iris 2026-12-10
 ---
 Saat tamanmu bertumbuh, semakin sulit menentukan apa yang mau ditanam. Daftar tanaman Moss Garden menampilkan dua angka untuk setiap tanaman: embun yang dibutuhkan untuk menanamnya dan embun yang dihasilkannya.
 
 ## Biaya dan produksi, dua angka
 
-Setiap baris daftar tanaman mencantumkan embun yang dibutuhkan untuk menanam tanaman itu dan embun yang dihasilkannya per jam. Tanaman yang lebih murah menghasilkan lebih sedikit, dan yang lebih mahal menghasilkan sebanyak itu lebih. Tanaman yang bisa kamu beli dengan embun saat ini tampak jelas di atas, dan tanaman yang belum bisa dibeli menunjukkan biaya yang memudar.
+Setiap baris daftar tanaman mencantumkan embun yang dibutuhkan untuk menanam tanaman itu dan embun yang dihasilkannya per detik. Tanaman yang lebih murah menghasilkan lebih sedikit, dan yang lebih mahal menghasilkan sebanyak itu lebih. Tanaman yang bisa kamu beli dengan embun saat ini tampak jelas di atas, dan tanaman yang belum bisa dibeli menunjukkan biaya yang memudar.
 
 ## Berapa lama biaya kembali
 
@@ -23,7 +24,7 @@ Kamu tidak perlu buru-buru membeli tanaman termahal. Beli tanaman yang cocok den
 ## Pertanyaan umum
 
 ### Apa arti angka di daftar tanaman?
-Embun yang dibutuhkan untuk menanam tanaman itu dan embun yang dihasilkannya per jam.
+Embun yang dibutuhkan untuk menanam tanaman itu dan embun yang dihasilkannya per detik.
 
 ### Bagaimana tanaman yang belum bisa saya beli terlihat?
 Biayanya tampak memudar. Tanaman yang bisa kamu beli dengan embun saat ini tampak jelas di atas.

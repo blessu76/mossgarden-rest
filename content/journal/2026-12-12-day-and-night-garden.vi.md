@@ -1,6 +1,7 @@
 ---
 title: "Ánh sáng khu vườn đổi theo giờ"
 description: "Hình ảnh khu vườn trong Moss Garden đổi ánh sáng và màu sắc theo từng thời điểm trong ngày. Buổi sáng dịu nhẹ, ban đêm có sao và trăng, không cần bạn chọn."
+copy_review: iris 2026-12-10
 ---
 Khu vườn không trông giống nhau suốt cả ngày. Mỗi lần bạn mở ứng dụng, Moss Garden lại chỉnh ánh sáng và màu sắc của hình ảnh khu vườn cho khớp với giờ hiện tại.
 

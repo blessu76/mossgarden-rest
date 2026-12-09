@@ -1,8 +1,9 @@
 ---
 title: "Gölet ve kıyı bitkileri tek bir yerde"
-description: "Bahçenin ortasındaki gölette nilüfer açar ve balıklar suya atlar. Düzenle düğmesinden bir düzen seç; kıyı bitkileri göletin çevresinde toplanır."
+description: "Kıyı bitkisi dikince bahçenin ortasında bir gölet oluşur; nilüfer açar ve balıklar suya atlar. Düzenle düğmesinden bir düzen seç; kıyı bitkileri göletin çevresinde toplanır."
+copy_review: iris 2026-12-10
 ---
-Bahçenin ortasında bir gölet var. Durgun yüzeyinde nilüfer açar ve ara sıra bir balık şıpırtıyla havaya atlar. Bahçe resmine sulamak için her dokunuşunda gölete de dalgalar yayılır.
+Kıyı bitkisi dikince bahçenin ortasında bir gölet oluşur. Durgun yüzeyinde nilüfer açar ve ara sıra bir balık şıpırtıyla havaya atlar. Bahçe resmine sulamak için her dokunuşunda gölete de dalgalar yayılır.
 
 ## Gölette ne var
 

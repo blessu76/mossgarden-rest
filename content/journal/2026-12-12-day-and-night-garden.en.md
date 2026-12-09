@@ -1,6 +1,7 @@
 ---
 title: "The garden's light changes with the hour"
 description: "The garden picture in Moss Garden shifts its light and color through the day. It is soft in the morning, and stars and a moon come out at night — no setting to pick."
+copy_review: iris 2026-12-10
 ---
 The garden doesn't look the same all day long. Each time you open the app, Moss Garden sets the light and color of the garden picture to match the hour.
 

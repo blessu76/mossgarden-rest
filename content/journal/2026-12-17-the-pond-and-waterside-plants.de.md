@@ -1,8 +1,9 @@
 ---
 title: "Der Teich und die Uferpflanzen an einem Ort"
-description: "Im Teich in der Mitte des Gartens blüht der Lotus und Fische springen aus dem Wasser. Wähle im Aufräumen-Knopf ein Arrangement und die Uferpflanzen sammeln sich um den Teich."
+description: "Pflanzt du Uferpflanzen, entsteht in der Mitte des Gartens ein Teich. Darin blüht der Lotus und Fische springen aus dem Wasser. Wähle im Aufräumen-Knopf ein Arrangement und die Uferpflanzen sammeln sich um den Teich."
+copy_review: iris 2026-12-10
 ---
-In der Mitte des Gartens liegt ein Teich. Auf seiner ruhigen Fläche blüht der Lotus und hin und wieder springt ein Fisch mit einem Platschen empor. Jedes Mal, wenn du das Gartenbild zum Gießen antippst, breiten sich auch über den Teich Wellen aus.
+Pflanzt du Uferpflanzen, entsteht in der Mitte des Gartens ein Teich. Auf seiner ruhigen Fläche blüht der Lotus und hin und wieder springt ein Fisch mit einem Platschen empor. Jedes Mal, wenn du das Gartenbild zum Gießen antippst, breiten sich auch über den Teich Wellen aus.
 
 ## Was im Teich ist
 

@@ -1,6 +1,7 @@
 ---
 title: "El botón de la tienda abajo a la derecha del jardín"
 description: "El botón de la tienda, abajo a la derecha del jardín, vende plantas y decoraciones por rocío. Está justo debajo del botón Ordenar, así que cultivar y decorar quedan a un toque."
+copy_review: iris 2026-12-10
 ---
 Mientras cuidas el jardín querrás plantar algo nuevo o colocar una decoración. Moss Garden mantiene un botón de tienda abajo a la derecha de la pantalla del jardín, donde puedes comprar plantas y decoraciones con rocío.
 

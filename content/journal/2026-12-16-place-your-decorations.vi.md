@@ -1,12 +1,13 @@
 ---
 title: "Đặt đồ trang trí trong vườn, rồi lại cất đi"
 description: "Món đồ trang trí bạn mua bằng sương đi về đúng vị trí của nó. Bạn có thể dời nó hoặc cất đi một lúc, và cất rồi đặt lại không tốn gì."
+copy_review: iris 2026-12-10
 ---
 Mỗi món đồ trang trí bạn có thể đặt trong vườn đều có vị trí riêng. Ghế băng nằm bên lối đi, đèn đá ở cổng — mỗi món đều có chỗ hợp với nó. Món bạn mua hiện ra ngay tại vị trí của nó.
 
 ## Đồ trang trí về đúng vị trí của nó
 
-Mua một món trong cửa hàng là nó được đặt ngay vào vị trí của nó. Có món đã có sẵn từ đầu, như ghế băng, đá bước, hàng rào và đèn đá, có món mở ra khi khách đến tích lại trong lúc bạn chăm vườn. Dù thế nào, vị trí đều cố định.
+Mua một món trong cửa hàng là nó được đặt ngay vào vị trí của nó. Có món đã có sẵn từ đầu, như đá bước, hàng rào, chậu hoa và đá rêu; có món mở ra trong lúc bạn chăm vườn — chẳng hạn ghế băng và đèn đá mở ra khi khách đến tích lại và sao sách mở dần. Dù thế nào, vị trí đều cố định.
 
 ## Dời một món
 

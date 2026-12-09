@@ -1,6 +1,7 @@
 ---
 title: "Wie du dein erstes Moos pflanzt"
 description: "Moss Garden beginnt mit einem kleinen Moos. Die Pflanzenliste zeigt, was du dir leisten kannst, und dein erstes Moos erwirtschaftet von selbst Tau."
+copy_review: iris 2026-12-10
 ---
 Wenn der Garten am Anfang leer ist, weiß man vielleicht nicht, wo man anfangen soll. Moss Garden beginnt mit einem einzigen kleinen Moos. Öffne die Pflanzenliste auf dem Gartenbildschirm, und das günstigste Moos steht ganz oben.
 

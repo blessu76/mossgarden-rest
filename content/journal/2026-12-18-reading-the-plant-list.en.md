@@ -1,12 +1,13 @@
 ---
 title: "Reading cost and production in the plant list"
 description: "The plant list shows each plant's cost alongside the dew it makes. Compare the two numbers to pick what to plant next."
+copy_review: iris 2026-12-10
 ---
 As your garden grows it gets harder to know what to plant. Moss Garden's plant list shows two numbers for every plant: the dew it costs to plant, and the dew that plant makes.
 
 ## Cost and production, two numbers
 
-Each row of the plant list gives the dew it costs to plant that plant and the dew it makes per hour. A cheaper plant makes less, and a pricier one makes that much more. Plants you can afford with your current dew show clearly at the top, and plants you can't buy yet show their cost faded.
+Each row of the plant list gives the dew it costs to plant that plant and the dew it makes per second. A cheaper plant makes less, and a pricier one makes that much more. Plants you can afford with your current dew show clearly at the top, and plants you can't buy yet show their cost faded.
 
 ## How long it takes to earn back the cost
 
@@ -23,7 +24,7 @@ You don't have to rush to buy the most expensive plant. Buy plants that fit the 
 ## Common questions
 
 ### What are the numbers in the plant list?
-The dew it costs to plant that plant, and the dew that plant makes per hour.
+The dew it costs to plant that plant, and the dew that plant makes per second.
 
 ### How do plants I can't buy yet look?
 Their cost appears faded. Plants you can afford with your current dew show clearly at the top.

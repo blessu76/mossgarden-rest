@@ -1,12 +1,13 @@
 ---
 title: "Bahçeye süs koymak ve geri kaldırmak"
 description: "Çiyle aldığın süs kendi yerine gider. Onu taşıyabilir ya da bir süre kaldırabilirsin; kaldırıp yeniden koymak hiçbir şeye mal olmaz."
+copy_review: iris 2026-12-10
 ---
 Bahçeye koyabileceğin her süsün kendi yeri vardır. Bank yol kenarına, taş fener girişe — her süsün ona uyan bir yeri vardır. Aldığın süs hemen yerinde görünür.
 
 ## Süsler kendi yerine gider
 
-Dükkândan bir süs al, hemen yerine konur. Bank, basamak taşı, çit ve taş fener gibi baştan beri var olan süsler olduğu gibi, bahçeyi düzenlerken konuklar biriktikçe açılan süsler de vardır. Her hâlükârda yer bellidir.
+Dükkândan bir süs al, hemen yerine konur. Basamak taşı, çit, saksı ve yosun kayası gibi baştan beri var olan süsler olduğu gibi, bahçeyi düzenlerken açılan süsler de vardır — örneğin bank ve taş fener, konuklar biriktikçe ve kodeks yıldızları arttıkça açılır. Her hâlükârda yer bellidir.
 
 ## Bir süsü taşımak
 

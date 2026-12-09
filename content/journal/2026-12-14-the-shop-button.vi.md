@@ -1,6 +1,7 @@
 ---
 title: "Nút cửa hàng ở góc dưới bên phải màn hình khu vườn"
 description: "Nút cửa hàng ở góc dưới bên phải màn hình khu vườn bán cây và đồ trang trí bằng sương. Nó nằm ngay dưới nút Dọn gọn, nên trồng và trang trí chỉ cách nhau một lần chạm."
+copy_review: iris 2026-12-10
 ---
 Khi chăm khu vườn, bạn sẽ muốn trồng thêm cây mới hoặc đặt một món đồ trang trí. Moss Garden đặt một nút cửa hàng ở góc dưới bên phải màn hình khu vườn, nơi bạn mua cây và đồ trang trí bằng sương.
 

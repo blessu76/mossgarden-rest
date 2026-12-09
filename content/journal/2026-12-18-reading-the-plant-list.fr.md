@@ -1,12 +1,13 @@
 ---
 title: "Lire le coût et la production dans la liste des plantes"
 description: "La liste des plantes indique le coût de chaque plante et la rosée qu'elle produit. Comparez les deux nombres pour choisir la prochaine plante."
+copy_review: iris 2026-12-10
 ---
 À mesure que votre jardin grandit, il devient difficile de savoir quoi planter. La liste des plantes de Moss Garden affiche deux nombres pour chaque plante : la rosée que coûte sa plantation et la rosée qu'elle produit.
 
 ## Coût et production, deux nombres
 
-Chaque ligne de la liste des plantes indique la rosée nécessaire pour planter cette plante et la rosée qu'elle produit par heure. Une plante moins chère produit moins, et une plante plus chère produit d'autant plus. Les plantes que vous pouvez payer avec votre rosée actuelle apparaissent nettement en haut, et celles que vous ne pouvez pas encore acheter affichent un coût estompé.
+Chaque ligne de la liste des plantes indique la rosée nécessaire pour planter cette plante et la rosée qu'elle produit par seconde. Une plante moins chère produit moins, et une plante plus chère produit d'autant plus. Les plantes que vous pouvez payer avec votre rosée actuelle apparaissent nettement en haut, et celles que vous ne pouvez pas encore acheter affichent un coût estompé.
 
 ## Le temps de récupérer le coût
 
@@ -23,7 +24,7 @@ Pas besoin de vous précipiter pour acheter la plante la plus chère. Achetez de
 ## Questions fréquentes
 
 ### Que sont les nombres de la liste des plantes ?
-La rosée nécessaire pour planter cette plante et la rosée qu'elle produit par heure.
+La rosée nécessaire pour planter cette plante et la rosée qu'elle produit par seconde.
 
 ### À quoi ressemblent les plantes que je ne peux pas encore acheter ?
 Leur coût apparaît estompé. Les plantes que vous pouvez payer avec votre rosée actuelle apparaissent nettement en haut.

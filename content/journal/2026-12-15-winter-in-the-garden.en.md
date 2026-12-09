@@ -1,12 +1,13 @@
 ---
 title: "Snow falls on the winter garden"
 description: "When winter comes, the garden's colors turn to snow and frost. Once the seasons come full circle and spring returns, a tree ring appears and the garden starts fresh."
+copy_review: iris 2026-12-10
 ---
 The garden has seasons too. When winter arrives after spring, summer and autumn, the garden's light and colors lean toward snow and frost. Unlike the deep greens of summer, the winter garden looks calm and pale.
 
 ## Colors that turn to snow and frost
 
-In winter the colors of the plants grow paler, and a texture like snow and frost settles across the garden. Because plants suited to the season fill the spots, plants that fit winter stand where summer's flowering trees once did. Base plants such as moss and bamboo stay through the seasons.
+In winter the colors of the plants grow paler, and a texture like snow and frost settles across the garden. With the season garden pack, plants suited to the season fill the spots, so plants that fit winter stand where summer's flowering trees once did. Base plants such as moss and bamboo stay through the seasons.
 
 ## Dew still gathers in the winter garden
 

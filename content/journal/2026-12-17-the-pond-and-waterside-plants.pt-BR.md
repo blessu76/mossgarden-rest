@@ -1,8 +1,9 @@
 ---
 title: "O lago e as plantas de beira d'água num só lugar"
-description: "No lago do centro do jardim floresce a flor de lótus e saltam peixes. Escolha um arranjo no botão Organizar e as plantas de beira d'água se reúnem ao redor do lago."
+description: "Plante uma planta de beira d'água e surge um lago no centro do jardim, onde floresce a flor de lótus e saltam peixes. Escolha um arranjo no botão Organizar e as plantas de beira d'água se reúnem ao redor do lago."
+copy_review: iris 2026-12-10
 ---
-Há um lago no centro do jardim. Sobre a superfície quieta floresce a flor de lótus e, de vez em quando, um peixe salta com um respingo. Toda vez que você toca a imagem do jardim para regá-lo, ondas também se espalham pelo lago.
+Plante uma planta de beira d'água e surge um lago no centro do jardim. Sobre a superfície quieta floresce a flor de lótus e, de vez em quando, um peixe salta com um respingo. Toda vez que você toca a imagem do jardim para regá-lo, ondas também se espalham pelo lago.
 
 ## O que há no lago
 

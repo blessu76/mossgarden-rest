@@ -1,8 +1,9 @@
 ---
 title: "Kolam dan tanaman tepi air di satu tempat"
-description: "Di kolam di tengah taman mekar teratai dan ikan melompat. Pilih tata letak dari tombol Rapikan dan tanaman tepi air berkumpul di sekitar kolam."
+description: "Tanam tanaman tepi air, kolam muncul di tengah taman, tempat teratai mekar dan ikan melompat. Pilih tata letak dari tombol Rapikan dan tanaman tepi air berkumpul di sekitar kolam."
+copy_review: iris 2026-12-10
 ---
-Ada kolam di tengah taman. Di permukaannya yang tenang mekar teratai dan sesekali ikan melompat dengan cipratan. Setiap kali kamu mengetuk gambar taman untuk menyiramnya, riak juga menyebar di kolam.
+Tanam tanaman tepi air, kolam muncul di tengah taman. Di permukaannya yang tenang mekar teratai dan sesekali ikan melompat dengan cipratan. Setiap kali kamu mengetuk gambar taman untuk menyiramnya, riak juga menyebar di kolam.
 
 ## Apa yang ada di kolam
 

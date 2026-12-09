@@ -1,6 +1,7 @@
 ---
 title: "Bahçe ekranının sağ altındaki dükkân düğmesi"
 description: "Bahçe ekranının sağ altındaki dükkân düğmesi, bitki ve süsleri çiyle satar. Tam Düzenle düğmesinin altında durur; yetiştirmek ve süslemek bir dokunuş uzakta."
+copy_review: iris 2026-12-10
 ---
 Bahçeni düzenlerken yeni bir şey dikmek ya da bir süs koymak istersin. Moss Garden, bahçe ekranının sağ altında bir dükkân düğmesi tutar; burada bitki ve süsleri çiyle alırsın.
 

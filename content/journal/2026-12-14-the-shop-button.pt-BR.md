@@ -1,6 +1,7 @@
 ---
 title: "O botão da loja no canto inferior direito do jardim"
 description: "O botão da loja, no canto inferior direito do jardim, vende plantas e decorações por orvalho. Ele fica logo abaixo do botão Organizar, então cultivar e decorar ficam a um toque."
+copy_review: iris 2026-12-10
 ---
 Enquanto cuida do jardim, você vai querer plantar algo novo ou colocar uma decoração. Moss Garden mantém um botão de loja no canto inferior direito da tela do jardim, onde você pode comprar plantas e decorações com orvalho.
 

@@ -1,6 +1,7 @@
 ---
 title: "Cómo plantar tu primer musgo"
 description: "Moss Garden empieza con un pequeño musgo. La lista de plantas muestra lo que puedes permitirte, y tu primer musgo empieza a producir rocío por sí solo."
+copy_review: iris 2026-12-10
 ---
 Cuando el jardín está vacío al principio, puede ser difícil saber por dónde empezar. Moss Garden comienza con un solo musgo pequeño. Abre la lista de plantas en la pantalla del jardín y el musgo más barato aparece arriba.
 

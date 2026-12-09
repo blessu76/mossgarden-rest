@@ -1,6 +1,7 @@
 ---
 title: "Cara menanam lumut pertamamu"
 description: "Moss Garden dimulai dengan sepetak lumut kecil. Daftar tanaman menunjukkan mana yang terjangkau, dan lumut pertamamu mulai menghasilkan embun sendiri."
+copy_review: iris 2026-12-10
 ---
 Saat taman masih kosong di awal, kamu mungkin bingung harus mulai dari mana. Moss Garden dimulai dengan satu lumut kecil. Buka daftar tanaman di layar taman, dan lumut termurah ada di paling atas.
 

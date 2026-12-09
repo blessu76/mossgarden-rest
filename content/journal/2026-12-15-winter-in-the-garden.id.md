@@ -1,12 +1,13 @@
 ---
 title: "Salju turun di taman musim dingin"
 description: "Saat musim dingin tiba, warna taman berubah jadi salju dan embun beku. Ketika musim berputar penuh dan semi kembali, muncul satu lingkaran kayu dan taman mulai dari awal."
+copy_review: iris 2026-12-10
 ---
 Taman juga punya musim. Saat musim dingin datang setelah semi, panas, dan gugur, cahaya dan warna taman condong ke salju dan embun beku. Berbeda dari hijau pekat musim panas, taman musim dingin tampak tenang dan pucat.
 
 ## Warna yang berubah jadi salju dan embun beku
 
-Di musim dingin warna tanaman jadi lebih pucat, dan tekstur seperti salju dan embun beku menyelimuti taman. Karena tanaman yang sesuai musim mengisi tempatnya, tempat pohon berbunga musim panas kini berdiri tanaman yang cocok untuk musim dingin. Tanaman dasar seperti lumut dan bambu tetap ada sepanjang musim.
+Di musim dingin warna tanaman jadi lebih pucat, dan tekstur seperti salju dan embun beku menyelimuti taman. Dengan Paket Taman Musim, tanaman yang sesuai musim mengisi tempatnya, sehingga tempat pohon berbunga musim panas kini berdiri tanaman yang cocok untuk musim dingin. Tanaman dasar seperti lumut dan bambu tetap ada sepanjang musim.
 
 ## Di taman musim dingin pun embun terkumpul
 

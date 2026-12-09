@@ -1,12 +1,13 @@
 ---
 title: "Tuyết rơi trên khu vườn mùa đông"
 description: "Khi mùa đông đến, màu sắc khu vườn chuyển sang tuyết và sương giá. Khi các mùa khép một vòng và xuân trở lại, một vòng gỗ xuất hiện và khu vườn bắt đầu lại."
+copy_review: iris 2026-12-10
 ---
 Khu vườn cũng có mùa. Khi mùa đông đến sau xuân, hạ và thu, ánh sáng cùng màu sắc khu vườn nghiêng về tuyết và sương giá. Khác với sắc xanh đậm của mùa hè, khu vườn mùa đông trông tĩnh lặng và nhạt nhòa.
 
 ## Sắc màu chuyển sang tuyết và sương giá
 
-Vào đông, màu của cây cối nhạt đi, và một lớp như tuyết và sương giá phủ khắp khu vườn. Vì cây hợp mùa lấp vào các vị trí, nơi từng có cây hoa mùa hè giờ đứng những cây hợp với mùa đông. Các cây nền như rêu và trúc vẫn ở lại suốt các mùa.
+Vào đông, màu của cây cối nhạt đi, và một lớp như tuyết và sương giá phủ khắp khu vườn. Với Gói Vườn bốn mùa, cây hợp mùa lấp vào các vị trí, nên nơi từng có cây hoa mùa hè giờ đứng những cây hợp với mùa đông. Các cây nền như rêu và trúc vẫn ở lại suốt các mùa.
 
 ## Khu vườn mùa đông vẫn tích sương
 

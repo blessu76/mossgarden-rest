@@ -1,8 +1,9 @@
 ---
 title: "L'étang et les plantes de berge au même endroit"
-description: "Le lotus fleurit sur l'étang au centre du jardin et des poissons sautent hors de l'eau. Choisissez une disposition via le bouton Ranger et les plantes de berge se rassemblent autour de l'étang."
+description: "Plantez une plante de berge et un étang apparaît au centre du jardin, où fleurit le lotus et où des poissons sautent hors de l'eau. Choisissez une disposition via le bouton Ranger et les plantes de berge se rassemblent autour de l'étang."
+copy_review: iris 2026-12-10
 ---
-Il y a un étang au centre du jardin. Sur sa surface tranquille fleurit le lotus et, de temps à autre, un poisson saute dans un clapotis. Chaque fois que vous touchez l'image du jardin pour l'arroser, des ondulations se propagent aussi sur l'étang.
+Plantez une plante de berge et un étang apparaît au centre du jardin. Sur sa surface tranquille fleurit le lotus et, de temps à autre, un poisson saute dans un clapotis. Chaque fois que vous touchez l'image du jardin pour l'arroser, des ondulations se propagent aussi sur l'étang.
 
 ## Ce qu'il y a dans l'étang
 

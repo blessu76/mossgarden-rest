@@ -1,12 +1,13 @@
 ---
 title: "La neige tombe sur le jardin d'hiver"
 description: "Quand l'hiver arrive, les couleurs du jardin virent à la neige et au givre. Quand les saisons bouclent leur cycle et que le printemps revient, un cerne apparaît et le jardin repart à neuf."
+copy_review: iris 2026-12-10
 ---
 Le jardin a lui aussi ses saisons. Quand l'hiver arrive après le printemps, l'été et l'automne, la lumière et les couleurs du jardin penchent vers la neige et le givre. Contrairement aux verts profonds de l'été, le jardin d'hiver paraît calme et pâle.
 
 ## Des couleurs qui virent à la neige et au givre
 
-En hiver, les couleurs des plantes pâlissent et une texture de neige et de givre s'étend sur le jardin. Comme les plantes propres à la saison occupent les emplacements, là où s'élevaient des arbres fleuris d'été se dressent des plantes propres à l'hiver. Les plantes de base, comme la mousse et le bambou, restent au fil des saisons.
+En hiver, les couleurs des plantes pâlissent et une texture de neige et de givre s'étend sur le jardin. Avec le pack Jardin des saisons, les plantes propres à la saison occupent les emplacements : là où s'élevaient des arbres fleuris d'été se dressent des plantes propres à l'hiver. Les plantes de base, comme la mousse et le bambou, restent au fil des saisons.
 
 ## Dans le jardin d'hiver, la rosée s'accumule aussi
 

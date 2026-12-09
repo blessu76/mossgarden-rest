@@ -1,12 +1,13 @@
 ---
 title: "Đọc giá và sản lượng trong danh sách cây"
 description: "Danh sách cây cho thấy giá của mỗi cây cùng lượng sương mà cây đó tạo ra. So hai con số này để chọn cây tiếp theo."
+copy_review: iris 2026-12-10
 ---
 Khi khu vườn lớn dần, việc biết nên trồng gì càng khó. Danh sách cây của Moss Garden hiển thị hai con số cho mỗi cây: lượng sương để trồng và lượng sương cây đó tạo ra.
 
 ## Giá và sản lượng, hai con số
 
-Mỗi dòng trong danh sách cây ghi lượng sương cần để trồng cây đó và lượng sương cây đó tạo ra mỗi giờ. Cây rẻ hơn tạo ra ít hơn, cây đắt hơn tạo ra nhiều hơn bấy nhiêu. Cây bạn mua được bằng lượng sương hiện có hiện rõ ở trên, còn cây chưa mua được thì hiển thị giá mờ đi.
+Mỗi dòng trong danh sách cây ghi lượng sương cần để trồng cây đó và lượng sương cây đó tạo ra mỗi giây. Cây rẻ hơn tạo ra ít hơn, cây đắt hơn tạo ra nhiều hơn bấy nhiêu. Cây bạn mua được bằng lượng sương hiện có hiện rõ ở trên, còn cây chưa mua được thì hiển thị giá mờ đi.
 
 ## Bao lâu để thu hồi giá
 
@@ -23,7 +24,7 @@ Bạn không cần vội mua cây đắt nhất. Hãy mua cây vừa với lư�
 ## Câu hỏi thường gặp
 
 ### Các con số trong danh sách cây là gì?
-Lượng sương cần để trồng cây đó và lượng sương cây đó tạo ra mỗi giờ.
+Lượng sương cần để trồng cây đó và lượng sương cây đó tạo ra mỗi giây.
 
 ### Cây chưa mua được trông thế nào?
 Giá của chúng hiển thị mờ đi. Cây bạn mua được bằng lượng sương hiện có hiện rõ ở trên.

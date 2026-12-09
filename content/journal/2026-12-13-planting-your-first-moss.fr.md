@@ -1,6 +1,7 @@
 ---
 title: "Comment planter votre première mousse"
 description: "Moss Garden commence avec une petite mousse. La liste des plantes montre ce que vous pouvez vous offrir, et votre première mousse se met à produire de la rosée."
+copy_review: iris 2026-12-10
 ---
 Quand le jardin est vide au début, il peut être difficile de savoir par où commencer. Moss Garden débute avec une seule petite mousse. Ouvrez la liste des plantes sur l'écran du jardin : la mousse la moins chère apparaît en haut.
 

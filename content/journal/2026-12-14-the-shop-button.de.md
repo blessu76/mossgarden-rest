@@ -1,6 +1,7 @@
 ---
 title: "Der Laden-Knopf unten rechts auf dem Gartenbildschirm"
 description: "Der Laden-Knopf unten rechts auf dem Gartenbildschirm verkauft Pflanzen und Dekorationen für Tau. Er sitzt direkt unter dem Aufräumen-Knopf, so sind Ziehen und Dekorieren nur einen Tipp entfernt."
+copy_review: iris 2026-12-10
 ---
 Beim Pflegen des Gartens möchtest du Neues pflanzen oder eine Dekoration aufstellen. Moss Garden hat unten rechts auf dem Gartenbildschirm einen Laden-Knopf, wo du Pflanzen und Dekorationen für Tau kaufst.
 

@@ -1,12 +1,13 @@
 ---
 title: "Poser des décorations dans le jardin, puis les retirer"
 description: "Une décoration achetée avec de la rosée va à sa propre place. Vous pouvez la déplacer ou la retirer un moment, et la retirer puis la reposer ne coûte rien."
+copy_review: iris 2026-12-10
 ---
 Chaque décoration que vous pouvez poser dans le jardin a sa propre place. Un banc se met au bord du chemin, une lanterne de pierre à l'entrée : chaque décoration a un endroit qui lui convient. La décoration que vous achetez apparaît aussitôt à sa place.
 
 ## Les décorations vont à leur propre place
 
-Achetez une décoration dans la boutique et elle est posée aussitôt à sa place. Certaines décorations sont là depuis le début, comme le banc, le pas japonais, la clôture et la lanterne de pierre, et d'autres s'ouvrent à mesure que les visiteurs s'accumulent pendant que vous entretenez le jardin. Dans tous les cas, la place est fixée.
+Achetez une décoration dans la boutique et elle est posée aussitôt à sa place. Certaines décorations sont là depuis le début, comme le pas japonais, la clôture, le pot de fleurs et le rocher moussu, et d'autres s'ouvrent au fil de l'entretien du jardin : le banc et la lanterne de pierre, par exemple, s'ouvrent quand les visiteurs s'accumulent et que les étoiles du codex s'additionnent. Dans tous les cas, la place est fixée.
 
 ## Déplacer une décoration
 

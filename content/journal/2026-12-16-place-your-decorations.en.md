@@ -1,12 +1,13 @@
 ---
 title: "Placing decorations in the garden, and taking them back"
 description: "A decoration you buy with dew goes to its own spot. You can move it or clear it away for a while, and clearing it and placing it again costs nothing."
+copy_review: iris 2026-12-10
 ---
 Each decoration you can set in the garden has its own spot. A bench sits by the path, a stone lantern by the entrance — every decoration has a place it suits. A decoration you buy appears in its spot right away.
 
 ## Decorations go to their own spot
 
-Buy a decoration in the shop and it is placed in its spot at once. Some decorations are there from the start, such as the bench, stepping stone, fence and stone lantern, and others open as guests gather while you tend the garden. Either way, the spot is set.
+Buy a decoration in the shop and it is placed in its spot at once. Some decorations are there from the start, such as the stepping stone, fence, flower pot and moss rock, and others open as you tend the garden — the bench and stone lantern, for instance, open as guests gather and codex stars add up. Either way, the spot is set.
 
 ## Moving a decoration
 

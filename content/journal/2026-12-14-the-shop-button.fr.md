@@ -1,6 +1,7 @@
 ---
 title: "Le bouton boutique en bas à droite de l'écran du jardin"
 description: "Le bouton boutique, en bas à droite de l'écran du jardin, vend plantes et décorations contre de la rosée. Il est juste sous le bouton Ranger : cultiver et décorer à un geste."
+copy_review: iris 2026-12-10
 ---
 En entretenant votre jardin, vous aurez envie de planter du nouveau ou de poser une décoration. Moss Garden garde un bouton boutique en bas à droite de l'écran du jardin, où vous achetez plantes et décorations contre de la rosée.
 

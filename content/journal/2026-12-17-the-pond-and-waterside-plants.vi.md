@@ -1,8 +1,9 @@
 ---
 title: "Gom hồ nước và cây ven bờ về một chỗ"
-description: "Hồ giữa vườn có hoa sen nở và cá nhảy lên. Chọn cách bày từ nút Dọn gọn, cây ven bờ sẽ tụ lại quanh hồ."
+description: "Trồng cây ven bờ thì một hồ nước hiện ra giữa vườn, có hoa sen nở và cá nhảy lên. Chọn cách bày từ nút Dọn gọn, cây ven bờ sẽ tụ lại quanh hồ."
+copy_review: iris 2026-12-10
 ---
-Giữa vườn có một hồ nước. Trên mặt nước tĩnh lặng, hoa sen nở và thỉnh thoảng có cá nhảy lên kèm tiếng tõm. Mỗi lần bạn chạm vào hình khu vườn để tưới, gợn sóng cũng lan trên hồ.
+Trồng cây ven bờ thì một hồ nước hiện ra giữa vườn. Trên mặt nước tĩnh lặng, hoa sen nở và thỉnh thoảng có cá nhảy lên kèm tiếng tõm. Mỗi lần bạn chạm vào hình khu vườn để tưới, gợn sóng cũng lan trên hồ.
 
 ## Những gì có trong hồ
 

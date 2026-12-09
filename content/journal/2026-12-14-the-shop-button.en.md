@@ -1,6 +1,7 @@
 ---
 title: "The shop button at the lower right of the garden screen"
 description: "The shop button at the lower right of the garden screen sells plants and decorations for dew. It sits just below the Tidy button, so growing and decorating are one tap apart."
+copy_review: iris 2026-12-10
 ---
 As you tend your garden you'll want to plant something new or set out a decoration. Moss Garden keeps a shop button at the lower right of the garden screen, where you can buy plants and decorations with dew.
 

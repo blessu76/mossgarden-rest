@@ -1,6 +1,7 @@
 ---
 title: "Tombol toko di kanan bawah layar taman"
 description: "Tombol toko di kanan bawah layar taman menjual tanaman dan hiasan dengan embun. Letaknya tepat di bawah tombol Rapikan, jadi menanam dan menghias hanya beda satu ketuk."
+copy_review: iris 2026-12-10
 ---
 Saat merawat taman, kamu akan ingin menanam sesuatu yang baru atau memasang hiasan. Moss Garden menaruh tombol toko di kanan bawah layar taman, tempat kamu membeli tanaman dan hiasan dengan embun.
 

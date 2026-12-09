@@ -1,12 +1,13 @@
 ---
 title: "Ler custo e produção na lista de plantas"
 description: "A lista de plantas mostra o custo de cada planta junto ao orvalho que ela produz. Compare os dois números para escolher a próxima planta."
+copy_review: iris 2026-12-10
 ---
 Conforme seu jardim cresce, fica difícil saber o que plantar. A lista de plantas do Moss Garden mostra dois números de cada planta: o orvalho que custa plantá-la e o orvalho que ela produz.
 
 ## Custo e produção, dois números
 
-Cada linha da lista de plantas mostra o orvalho que custa plantar aquela planta e o orvalho que ela produz por hora. Uma planta mais barata produz menos, e uma mais cara produz outro tanto a mais. As plantas que você pode pagar com o orvalho atual aparecem com clareza no topo, e as que ainda não pode comprar mostram o custo esmaecido.
+Cada linha da lista de plantas mostra o orvalho que custa plantar aquela planta e o orvalho que ela produz por segundo. Uma planta mais barata produz menos, e uma mais cara produz outro tanto a mais. As plantas que você pode pagar com o orvalho atual aparecem com clareza no topo, e as que ainda não pode comprar mostram o custo esmaecido.
 
 ## Quanto tempo leva para recuperar o custo
 
@@ -23,7 +24,7 @@ Você não precisa correr para comprar a planta mais cara. Compre plantas que ca
 ## Perguntas frequentes
 
 ### O que são os números na lista de plantas?
-O orvalho que custa plantar aquela planta e o orvalho que ela produz por hora.
+O orvalho que custa plantar aquela planta e o orvalho que ela produz por segundo.
 
 ### Como aparecem as plantas que ainda não posso comprar?
 O custo delas aparece esmaecido. As plantas que você pode pagar com o orvalho atual aparecem com clareza no topo.

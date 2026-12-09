@@ -1,8 +1,9 @@
 ---
 title: "El estanque y las plantas de ribera en un solo sitio"
-description: "En el estanque del centro del jardín florece el loto y saltan peces. Elige una disposición en el botón Ordenar y las plantas de ribera se reúnen alrededor del estanque."
+description: "Si plantas una planta de ribera, aparece un estanque en el centro del jardín, donde florece el loto y saltan peces. Elige una disposición en el botón Ordenar y las plantas de ribera se reúnen alrededor del estanque."
+copy_review: iris 2026-12-10
 ---
-Hay un estanque en el centro del jardín. Sobre su superficie quieta florece el loto y, de vez en cuando, un pez salta con un chapuzón. Cada vez que tocas la imagen del jardín para regarlo, también se extienden ondas por el estanque.
+Si plantas una planta de ribera, aparece un estanque en el centro del jardín. Sobre su superficie quieta florece el loto y, de vez en cuando, un pez salta con un chapuzón. Cada vez que tocas la imagen del jardín para regarlo, también se extienden ondas por el estanque.
 
 ## Qué hay en el estanque
 

@@ -1,6 +1,7 @@
 ---
 title: "Cách trồng cây rêu đầu tiên"
 description: "Moss Garden bắt đầu với một nhúm rêu nhỏ. Danh sách cây cho biết bạn đủ khả năng trồng gì, và cây rêu đầu tiên bắt đầu tạo sương tự động."
+copy_review: iris 2026-12-10
 ---
 Khi khu vườn còn trống lúc ban đầu, có thể bạn chưa biết bắt đầu từ đâu. Moss Garden khởi đầu bằng một nhúm rêu nhỏ. Mở danh sách cây trên màn hình khu vườn, cây rêu rẻ nhất nằm ở trên cùng.
 

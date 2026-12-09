@@ -1,12 +1,13 @@
 ---
 title: "Cai neve no jardim de inverno"
 description: "Quando o inverno chega, as cores do jardim viram neve e geada. Quando as estações dão a volta e a primavera volta, surge um anel e o jardim recomeça."
+copy_review: iris 2026-12-10
 ---
 O jardim também tem estações. Quando o inverno chega depois da primavera, do verão e do outono, a luz e as cores do jardim puxam para a neve e a geada. Diferente dos verdes intensos do verão, o jardim de inverno parece calmo e pálido.
 
 ## Cores que viram neve e geada
 
-No inverno as cores das plantas ficam mais pálidas e uma textura como de neve e geada se espalha pelo jardim. Como as plantas próprias da estação ocupam os lugares, onde antes havia árvores floridas de verão agora ficam plantas próprias do inverno. As plantas de base, como o musgo e o bambu, permanecem ao longo das estações.
+No inverno as cores das plantas ficam mais pálidas e uma textura como de neve e geada se espalha pelo jardim. Com o Pacote Jardim das Estações, as plantas próprias da estação ocupam os lugares, de modo que onde antes havia árvores floridas de verão agora ficam plantas próprias do inverno. As plantas de base, como o musgo e o bambu, permanecem ao longo das estações.
 
 ## No jardim de inverno o orvalho também se junta
 

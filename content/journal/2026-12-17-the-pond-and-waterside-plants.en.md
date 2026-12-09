@@ -1,8 +1,9 @@
 ---
 title: "The pond and the waterside plants in one spot"
-description: "Lotus blooms on the pond in the middle of the garden and fish leap from the water. Choose a layout from the Tidy button and the waterside plants gather around the pond."
+description: "Plant a waterside plant and a pond appears in the middle of the garden, where lotus blooms and fish leap from the water. Choose a layout from the Tidy button and the waterside plants gather around the pond."
+copy_review: iris 2026-12-10
 ---
-There's a pond in the middle of the garden. Lotus blooms on its still surface, and now and then a fish leaps up with a splash. Every time you tap the garden picture to water it, ripples spread across the pond too.
+Plant a waterside plant and a pond appears in the middle of the garden. Lotus blooms on its still surface, and now and then a fish leaps up with a splash. Every time you tap the garden picture to water it, ripples spread across the pond too.
 
 ## What's in the pond
 

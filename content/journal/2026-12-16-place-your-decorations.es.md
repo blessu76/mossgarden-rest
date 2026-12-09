@@ -1,12 +1,13 @@
 ---
 title: "Colocar decoraciones en el jardín y volver a quitarlas"
 description: "Una decoración que compras con rocío va a su propio sitio. Puedes moverla o quitarla un tiempo, y quitarla y volver a colocarla no cuesta nada."
+copy_review: iris 2026-12-10
 ---
 Cada decoración que puedes poner en el jardín tiene su propio sitio. Un banco va junto al camino, una linterna de piedra en la entrada: cada decoración tiene un lugar que le sienta bien. La decoración que compras aparece en su sitio al momento.
 
 ## Las decoraciones van a su propio sitio
 
-Compra una decoración en la tienda y se coloca en su sitio al instante. Algunas decoraciones están desde el principio, como el banco, el escalón, la valla y la linterna de piedra, y otras se abren cuando se juntan visitantes mientras cuidas el jardín. En cualquier caso, el sitio está fijado.
+Compra una decoración en la tienda y se coloca en su sitio al instante. Algunas decoraciones están desde el principio, como el escalón, la valla, la maceta y la roca de musgo, y otras se abren mientras cuidas el jardín: el banco y la linterna de piedra, por ejemplo, se abren cuando se juntan visitantes y suman estrellas de la enciclopedia. En cualquier caso, el sitio está fijado.
 
 ## Mover una decoración
 

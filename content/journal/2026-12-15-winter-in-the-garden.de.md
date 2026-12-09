@@ -1,12 +1,13 @@
 ---
 title: "Schnee fällt auf den winterlichen Garten"
 description: "Wenn der Winter kommt, wechseln die Farben des Gartens zu Schnee und Frost. Wenn die Jahreszeiten sich schließen und der Frühling zurückkehrt, entsteht ein Jahresring und der Garten beginnt von vorn."
+copy_review: iris 2026-12-10
 ---
 Der Garten hat ebenfalls Jahreszeiten. Wenn nach Frühling, Sommer und Herbst der Winter kommt, neigen sich Licht und Farben des Gartens zu Schnee und Frost. Anders als die tiefen Grüntöne des Sommers wirkt der Wintergarten ruhig und blass.
 
 ## Farben, die zu Schnee und Frost werden
 
-Im Winter werden die Farben der Pflanzen blasser, und eine Textur wie Schnee und Frost legt sich über den Garten. Weil Pflanzen der jeweiligen Jahreszeit die Plätze füllen, stehen dort, wo im Sommer blühende Bäume waren, nun wintertaugliche Pflanzen. Grundpflanzen wie Moos und Bambus bleiben über die Jahreszeiten hinweg.
+Im Winter werden die Farben der Pflanzen blasser, und eine Textur wie Schnee und Frost legt sich über den Garten. Mit dem Jahreszeiten-Gartenpaket füllen Pflanzen der jeweiligen Jahreszeit die Plätze, sodass dort, wo im Sommer blühende Bäume waren, nun wintertaugliche Pflanzen stehen. Grundpflanzen wie Moos und Bambus bleiben über die Jahreszeiten hinweg.
 
 ## Auch im Wintergarten sammelt sich Tau
 

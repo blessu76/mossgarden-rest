@@ -1,6 +1,7 @@
 ---
 title: "La lumière du jardin change avec l'heure"
 description: "L'image du jardin dans Moss Garden change de lumière et de couleur au fil de la journée. Douce le matin, elle laisse apparaître étoiles et lune la nuit, sans rien à choisir."
+copy_review: iris 2026-12-10
 ---
 Le jardin ne reste pas identique toute la journée. Chaque fois que vous ouvrez l'application, Moss Garden règle la lumière et la couleur de l'image du jardin sur l'heure qu'il est.
 

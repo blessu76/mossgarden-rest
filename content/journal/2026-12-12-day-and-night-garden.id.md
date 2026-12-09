@@ -1,6 +1,7 @@
 ---
 title: "Cahaya taman berubah mengikuti waktu"
 description: "Gambar taman di Moss Garden berubah cahaya dan warnanya sepanjang hari. Pagi terasa lembut, malam muncul bintang dan bulan, tanpa perlu kamu pilih."
+copy_review: iris 2026-12-10
 ---
 Taman tidak tampak sama sepanjang hari. Setiap kali kamu membuka aplikasi, Moss Garden menyesuaikan cahaya dan warna gambar taman dengan waktu saat itu.
 

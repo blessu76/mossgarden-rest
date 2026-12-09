@@ -1,6 +1,7 @@
 ---
 title: "Das Licht des Gartens wandelt sich mit der Stunde"
 description: "Das Gartenbild in Moss Garden ändert im Tagesverlauf Licht und Farbe. Morgens ist es zart, nachts steigen Sterne und Mond auf — ohne dass du etwas wählen musst."
+copy_review: iris 2026-12-10
 ---
 Der Garten sieht nicht den ganzen Tag gleich aus. Jedes Mal, wenn du die App öffnest, stellt Moss Garden Licht und Farbe des Gartenbilds auf die aktuelle Stunde ein.
 

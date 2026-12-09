@@ -1,12 +1,13 @@
 ---
 title: "Memasang hiasan di taman, lalu menyingkirkannya lagi"
 description: "Hiasan yang kamu beli dengan embun pergi ke tempatnya sendiri. Kamu bisa memindahkannya atau menyingkirkannya sementara, dan menyingkirkan lalu memasang lagi tidak berbiaya."
+copy_review: iris 2026-12-10
 ---
 Setiap hiasan yang bisa kamu pasang di taman punya tempatnya sendiri. Bangku duduk di tepi jalan, lentera batu di pintu masuk — setiap hiasan punya tempat yang cocok. Hiasan yang kamu beli langsung muncul di tempatnya.
 
 ## Hiasan pergi ke tempatnya sendiri
 
-Beli hiasan di toko dan ia langsung dipasang di tempatnya. Ada hiasan yang sudah ada sejak awal, seperti bangku, batu pijakan, pagar, dan lentera batu, dan ada pula yang terbuka saat tamu menumpuk seiring kamu merawat taman. Apa pun itu, tempatnya sudah ditentukan.
+Beli hiasan di toko dan ia langsung dipasang di tempatnya. Ada hiasan yang sudah ada sejak awal, seperti batu pijakan, pagar, pot bunga, dan batu berlumut; ada pula yang terbuka seiring kamu merawat taman — bangku dan lentera batu, misalnya, terbuka saat tamu menumpuk dan bintang kodeks bertambah. Apa pun itu, tempatnya sudah ditentukan.
 
 ## Memindahkan hiasan
 
