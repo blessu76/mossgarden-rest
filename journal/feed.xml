@@ -4,10 +4,34 @@
 <id>https://mossgarden.ipe.rest/journal/</id>
 <title>Production journal — Moss Garden</title>
 <subtitle>One short story a day about how Moss Garden is made.</subtitle>
-<updated>2026-12-10T16:08:00+09:00</updated>
+<updated>2026-12-11T12:29:00+09:00</updated>
 <link rel="self" type="application/atom+xml" href="https://mossgarden.ipe.rest/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/"/>
 <author><name>ipe()</name></author>
+<entry>
+<id>https://mossgarden.ipe.rest/journal/soften-lightning/</id>
+<title>Soften the light when lightning strikes</title>
+<link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/soften-lightning/"/>
+<published>2026-12-11T12:29:00+09:00</published>
+<updated>2026-12-11T12:29:00+09:00</updated>
+<summary>Reduce lightning flashes in Settings to see a faint glow when lightning strikes. The garden can also follow your device’s Reduce Motion setting.</summary>
+<content type="html">&lt;p&gt;When lightning strikes during a storm in the garden, the screen can flash brightly. Open Reduce lightning flashes in Settings to choose how it looks.&lt;/p&gt;
+&lt;h2&gt;What Reduce does&lt;/h2&gt;
+&lt;p&gt;Choose Reduce to show a faint glow that rises and fades once when lightning strikes. The lightning bolt itself is hidden in this mode.&lt;/p&gt;
+&lt;h2&gt;Follow your device&lt;/h2&gt;
+&lt;p&gt;Choose Device to let the garden follow the iOS Reduce Motion setting. The line below the options tells you whether flashes are currently reduced with that setting.&lt;/p&gt;
+&lt;h2&gt;Change your choice any time&lt;/h2&gt;
+&lt;p&gt;Come back to the same setting whenever you want to change the effect. Choose Normal to use the garden’s usual lightning effect.&lt;/p&gt;
+&lt;h2&gt;Thunder and vibration&lt;/h2&gt;
+&lt;p&gt;The sound and vibration still follow their own settings when you reduce the flash. You can adjust each of them separately in Settings.&lt;/p&gt;
+&lt;h2&gt;Common questions&lt;/h2&gt;
+&lt;h3&gt;Where do I change the lightning effect?&lt;/h3&gt;
+&lt;p&gt;Open Settings and look for Reduce lightning flashes. You can pick Device, Reduce or Normal.&lt;/p&gt;
+&lt;h3&gt;What does lightning look like with Reduce selected?&lt;/h3&gt;
+&lt;p&gt;A faint glow spreads across the screen and fades once.&lt;/p&gt;
+&lt;h3&gt;What kind of game is Moss Garden?&lt;/h3&gt;
+&lt;p&gt;Moss Garden is an idle game for iOS. Grow plants in your garden and collect dew as you go.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://mossgarden.ipe.rest/journal/moving-decorations/</id>
 <title>Find a new spot for the garden bench</title>

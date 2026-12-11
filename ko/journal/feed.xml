@@ -4,10 +4,34 @@
 <id>https://mossgarden.ipe.rest/ko/journal/</id>
 <title>제작 저널 — 이끼정원 (Moss Garden)</title>
 <subtitle>이끼정원을 만드는 이야기를 하루에 한 편씩 올립니다.</subtitle>
-<updated>2026-12-10T16:08:00+09:00</updated>
+<updated>2026-12-11T12:29:00+09:00</updated>
 <link rel="self" type="application/atom+xml" href="https://mossgarden.ipe.rest/ko/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/ko/journal/"/>
 <author><name>ipe()</name></author>
+<entry>
+<id>https://mossgarden.ipe.rest/ko/journal/soften-lightning/</id>
+<title>정원의 번개를 한층 옅게 봅니다</title>
+<link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/ko/journal/soften-lightning/"/>
+<published>2026-12-11T12:29:00+09:00</published>
+<updated>2026-12-11T12:29:00+09:00</updated>
+<summary>설정에서 번개 깜빡임을 줄이면 번개가 칠 때 화면에 옅은 빛이 퍼집니다. 기기의 동작 줄이기를 따를 수도 있습니다.</summary>
+<content type="html">&lt;p&gt;정원에 비가 오다가 번개가 칠 때, 밝게 번쩍이는 화면이 부담스러울 수 있습니다. 설정의 「번개 깜빡임 줄이기」에서 화면에 나타나는 번개 효과를 고를 수 있습니다.&lt;/p&gt;
+&lt;h2&gt;줄임을 선택하면&lt;/h2&gt;
+&lt;p&gt;설정에서 「줄임」을 고르면 번개가 칠 때 옅은 빛이 한 번 퍼졌다가 잦아듭니다. 화면에 번개 줄기는 그려지지 않습니다.&lt;/p&gt;
+&lt;h2&gt;기기 설정 따르기&lt;/h2&gt;
+&lt;p&gt;「기기 따름」을 고르면 iOS의 「동작 줄이기」 설정에 맞춰 번개 효과가 적용됩니다. 이 선택지 아래에 현재 기기 설정으로 번개 효과가 줄어드는지 표시됩니다.&lt;/p&gt;
+&lt;h2&gt;다른 선택지로 바꾸기&lt;/h2&gt;
+&lt;p&gt;언제든 같은 설정으로 돌아와 원하는 효과를 고를 수 있습니다. 「줄이지 않음」을 고르면 정원에 원래의 번개 효과가 적용됩니다.&lt;/p&gt;
+&lt;h2&gt;천둥 소리와 진동&lt;/h2&gt;
+&lt;p&gt;화면 효과를 줄여도 소리와 진동은 각각의 설정에 따라 재생됩니다. 천둥 소리나 진동이 신경 쓰인다면 설정에서 소리와 진동을 따로 조절할 수 있습니다.&lt;/p&gt;
+&lt;h2&gt;자주 묻는 질문&lt;/h2&gt;
+&lt;h3&gt;번개 효과 조절은 어디에서 하나요?&lt;/h3&gt;
+&lt;p&gt;설정에서 「번개 깜빡임 줄이기」를 찾으세요. 「기기 따름」, 「줄임」, 「줄이지 않음」 중에서 고릅니다.&lt;/p&gt;
+&lt;h3&gt;줄임을 고르면 번개가 어떻게 보이나요?&lt;/h3&gt;
+&lt;p&gt;화면에 옅은 빛이 한 번 퍼졌다가 사라집니다.&lt;/p&gt;
+&lt;h3&gt;이끼정원은 어떤 게임인가요?&lt;/h3&gt;
+&lt;p&gt;이끼정원은 iOS용 방치형 게임입니다. 정원에 식물을 심고 키우면서 이슬을 모읍니다.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://mossgarden.ipe.rest/ko/journal/moving-decorations/</id>
 <title>벤치를 옮겨 정원 자리를 바꿉니다</title>
