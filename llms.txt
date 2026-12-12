@@ -23,6 +23,7 @@ Moss Garden is a single-player idle game by ipe() (https://ipe.rest/). It is in 
 
 Feed: https://mossgarden.ipe.rest/journal/feed.xml (Korean: https://mossgarden.ipe.rest/ko/journal/feed.xml)
 
+- [The garden's light changes with the hour](https://mossgarden.ipe.rest/journal/day-and-night-garden/) — 2026-12-12
 - [Soften the light when lightning strikes](https://mossgarden.ipe.rest/journal/soften-lightning/) — 2026-12-11
 - [Find a new spot for the garden bench](https://mossgarden.ipe.rest/journal/moving-decorations/) — 2026-12-10
 - [Give a plant a name](https://mossgarden.ipe.rest/journal/plant-names/) — 2026-12-09

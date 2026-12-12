@@ -4,10 +4,34 @@
 <id>https://mossgarden.ipe.rest/journal/</id>
 <title>Production journal — Moss Garden</title>
 <subtitle>One short story a day about how Moss Garden is made.</subtitle>
-<updated>2026-12-11T12:29:00+09:00</updated>
+<updated>2026-12-12T15:20:00+09:00</updated>
 <link rel="self" type="application/atom+xml" href="https://mossgarden.ipe.rest/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/"/>
 <author><name>ipe()</name></author>
+<entry>
+<id>https://mossgarden.ipe.rest/journal/day-and-night-garden/</id>
+<title>The garden&#x27;s light changes with the hour</title>
+<link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/day-and-night-garden/"/>
+<published>2026-12-12T15:20:00+09:00</published>
+<updated>2026-12-12T15:20:00+09:00</updated>
+<summary>The garden picture in Moss Garden shifts its light and color through the day. It is soft in the morning, and stars and a moon come out at night — no setting to pick.</summary>
+<content type="html">&lt;p&gt;The garden doesn&amp;#x27;t look the same all day long. Each time you open the app, Moss Garden sets the light and color of the garden picture to match the hour.&lt;/p&gt;
+&lt;h2&gt;Light that follows the hour&lt;/h2&gt;
+&lt;p&gt;The garden picture shifts its brightness and color through morning, day, evening and night. In the morning the light is soft and pale; by day the colors grow clearer. Toward evening a warm tone settles in, and at night the scene darkens as stars and a moon rise in the sky.&lt;/p&gt;
+&lt;h2&gt;Blended with the season&amp;#x27;s light&lt;/h2&gt;
+&lt;p&gt;That light comes together with the season too. A winter night and a summer day each have their own mood. Because the hour and the season decide it together, the same garden looks a little different every time you open it.&lt;/p&gt;
+&lt;h2&gt;Nothing to choose&lt;/h2&gt;
+&lt;p&gt;There&amp;#x27;s no setting for picking a time of day. The garden follows your device&amp;#x27;s clock and moves on its own, so you can simply open it and see the garden as it is right now.&lt;/p&gt;
+&lt;h2&gt;Watching it slowly&lt;/h2&gt;
+&lt;p&gt;Look in over the course of a day and you can see how the garden&amp;#x27;s light drifts. Even in a short visit, the current hour is part of what you see.&lt;/p&gt;
+&lt;h2&gt;Common questions&lt;/h2&gt;
+&lt;h3&gt;Can I choose the garden&amp;#x27;s light myself?&lt;/h3&gt;
+&lt;p&gt;No. The garden changes its morning, day, evening and night light on its own, following your device&amp;#x27;s clock.&lt;/p&gt;
+&lt;h3&gt;What shows at night?&lt;/h3&gt;
+&lt;p&gt;Stars and a moon rise in the darkened sky, and the garden appears in calmer colors than by day.&lt;/p&gt;
+&lt;h3&gt;What kind of game is Moss Garden?&lt;/h3&gt;
+&lt;p&gt;Moss Garden is an idle game for iOS. Grow plants in your garden and collect dew as you go.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://mossgarden.ipe.rest/journal/soften-lightning/</id>
 <title>Soften the light when lightning strikes</title>
