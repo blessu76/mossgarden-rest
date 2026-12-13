@@ -4,10 +4,34 @@
 <id>https://mossgarden.ipe.rest/journal/</id>
 <title>Production journal — Moss Garden</title>
 <subtitle>One short story a day about how Moss Garden is made.</subtitle>
-<updated>2026-12-12T15:20:00+09:00</updated>
+<updated>2026-12-13T16:56:00+09:00</updated>
 <link rel="self" type="application/atom+xml" href="https://mossgarden.ipe.rest/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/"/>
 <author><name>ipe()</name></author>
+<entry>
+<id>https://mossgarden.ipe.rest/journal/planting-your-first-moss/</id>
+<title>How to plant your first moss</title>
+<link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/planting-your-first-moss/"/>
+<published>2026-12-13T16:56:00+09:00</published>
+<updated>2026-12-13T16:56:00+09:00</updated>
+<summary>Moss Garden starts you with a place for a small moss. The plant list shows what you can afford, and your first moss begins earning dew on its own.</summary>
+<content type="html">&lt;p&gt;When the garden is empty at first, it can be hard to know where to start. Moss Garden begins with a single small moss. Open the plant list on the garden screen and the cheapest moss sits at the top.&lt;/p&gt;
+&lt;h2&gt;Choosing your first moss&lt;/h2&gt;
+&lt;p&gt;The plant list shows the plants you can grow together with their cost. At the start you won&amp;#x27;t have much dew, so pick the cheapest moss first. If you don&amp;#x27;t have enough dew, that plant&amp;#x27;s cost appears faded.&lt;/p&gt;
+&lt;h2&gt;Once planted, it grows on its own&lt;/h2&gt;
+&lt;p&gt;Plant the first moss and it starts to grow right there. A planted plant slowly makes dew as time passes. The garden keeps growing even while the app is closed, so when you return you can see the dew gathered in the meantime.&lt;/p&gt;
+&lt;h2&gt;Water it for a little more&lt;/h2&gt;
+&lt;p&gt;Tap the garden picture to water it. The dew you get from watering adds to the dew your planted plants make. You don&amp;#x27;t need to come back often — a tap whenever you think of it is enough.&lt;/p&gt;
+&lt;h2&gt;Add one plant at a time&lt;/h2&gt;
+&lt;p&gt;As dew gathers you can plant the next one. What began as a single moss becomes a garden full of plants after a few days. There&amp;#x27;s no rush; the garden grows slowly on its own.&lt;/p&gt;
+&lt;h2&gt;Common questions&lt;/h2&gt;
+&lt;h3&gt;How do I start?&lt;/h3&gt;
+&lt;p&gt;Open the plant list and pick the cheapest moss to plant. Your garden begins with that first moss.&lt;/p&gt;
+&lt;h3&gt;What do I need to plant a moss?&lt;/h3&gt;
+&lt;p&gt;Dew. If you don&amp;#x27;t have enough, that plant&amp;#x27;s cost appears faded.&lt;/p&gt;
+&lt;h3&gt;What kind of game is Moss Garden?&lt;/h3&gt;
+&lt;p&gt;Moss Garden is an idle game for iOS. Grow plants in your garden and collect dew as you go.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://mossgarden.ipe.rest/journal/day-and-night-garden/</id>
 <title>The garden&#x27;s light changes with the hour</title>
