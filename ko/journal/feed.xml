@@ -4,10 +4,34 @@
 <id>https://mossgarden.ipe.rest/ko/journal/</id>
 <title>제작 저널 — 이끼정원 (Moss Garden)</title>
 <subtitle>이끼정원을 만드는 이야기를 하루에 한 편씩 올립니다.</subtitle>
-<updated>2026-12-13T16:56:00+09:00</updated>
+<updated>2026-12-14T17:47:00+09:00</updated>
 <link rel="self" type="application/atom+xml" href="https://mossgarden.ipe.rest/ko/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/ko/journal/"/>
 <author><name>ipe()</name></author>
+<entry>
+<id>https://mossgarden.ipe.rest/ko/journal/the-shop-button/</id>
+<title>정원 화면 오른쪽 아래의 가게 버튼</title>
+<link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/ko/journal/the-shop-button/"/>
+<published>2026-12-14T17:47:00+09:00</published>
+<updated>2026-12-14T17:47:00+09:00</updated>
+<summary>정원 화면 오른쪽 아래 가게 버튼을 누르면 식물과 장식을 이슬로 삽니다. 정리 버튼 바로 아래에 있어, 키우기와 꾸미기를 한자리에서 오갑니다.</summary>
+<content type="html">&lt;p&gt;정원을 가꾸다 보면 새 식물을 심거나 장식을 놓고 싶어집니다. 이끼정원은 정원 화면 오른쪽 아래에 가게 버튼을 두어, 이슬로 식물과 장식을 살 수 있게 했습니다.&lt;/p&gt;
+&lt;h2&gt;가게 버튼이 있는 자리&lt;/h2&gt;
+&lt;p&gt;가게 버튼은 정원 그림의 오른쪽 아래, 정리 버튼 바로 아래에 있습니다. 정원을 보다가 눌러 가게를 열고, 사고 나서 다시 정원으로 돌아옵니다.&lt;/p&gt;
+&lt;h2&gt;이슬로 식물과 장식 사기&lt;/h2&gt;
+&lt;p&gt;가게에서는 식물 목록과 장식 목록을 함께 봅니다. 물을 주거나 식물이 모아 준 이슬로 새 식물을 사서 심고, 벤치나 석등 같은 장식도 살 수 있습니다. 이슬이 모자라면 그 물건의 값이 흐리게 보입니다.&lt;/p&gt;
+&lt;h2&gt;산 것은 바로 놓입니다&lt;/h2&gt;
+&lt;p&gt;산 식물은 정원에 심어지고, 장식은 정해진 자리에 놓입니다. 자리를 바꾸고 싶으면 장식을 꾹 눌러 옮길 수 있습니다. 장식은 보기만 하는 것이라 정원이 자라는 속도에는 영향을 주지 않습니다.&lt;/p&gt;
+&lt;h2&gt;천천히 채우는 가게&lt;/h2&gt;
+&lt;p&gt;가게의 물건을 다 사야 하는 것은 아닙니다. 이슬이 모이는 만큼 하나씩 사서 정원을 조금씩 채워 가면 됩니다. 급하게 사지 않아도 정원은 그대로 자랍니다.&lt;/p&gt;
+&lt;h2&gt;자주 묻는 질문&lt;/h2&gt;
+&lt;h3&gt;가게는 어디에 있나요?&lt;/h3&gt;
+&lt;p&gt;정원 화면 오른쪽 아래, 정리 버튼 바로 아래에 있습니다.&lt;/p&gt;
+&lt;h3&gt;가게에서 무엇을 살 수 있나요?&lt;/h3&gt;
+&lt;p&gt;이슬로 식물과 장식을 삽니다. 산 식물은 심어지고, 장식은 정해진 자리에 놓입니다.&lt;/p&gt;
+&lt;h3&gt;이끼정원은 어떤 게임인가요?&lt;/h3&gt;
+&lt;p&gt;이끼정원은 iOS용 방치형 게임입니다. 정원에 식물을 심고 키우면서 이슬을 모읍니다.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://mossgarden.ipe.rest/ko/journal/planting-your-first-moss/</id>
 <title>첫 이끼를 심는 법</title>
