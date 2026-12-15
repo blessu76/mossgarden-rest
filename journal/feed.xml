@@ -4,10 +4,32 @@
 <id>https://mossgarden.ipe.rest/journal/</id>
 <title>Production journal — Moss Garden</title>
 <subtitle>One short story a day about how Moss Garden is made.</subtitle>
-<updated>2026-12-14T17:47:00+09:00</updated>
+<updated>2026-12-15T13:54:00+09:00</updated>
 <link rel="self" type="application/atom+xml" href="https://mossgarden.ipe.rest/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/"/>
 <author><name>ipe()</name></author>
+<entry>
+<id>https://mossgarden.ipe.rest/journal/winter-in-the-garden/</id>
+<title>Snow falls on the winter garden</title>
+<link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/winter-in-the-garden/"/>
+<published>2026-12-15T13:54:00+09:00</published>
+<updated>2026-12-15T13:54:00+09:00</updated>
+<summary>When winter comes, the garden&#x27;s colors turn to snow and frost. Once the seasons come full circle and spring returns, a tree ring appears and the garden starts fresh.</summary>
+<content type="html">&lt;p&gt;The garden has seasons too. When winter arrives after spring, summer and autumn, the garden&amp;#x27;s light and colors lean toward snow and frost. Unlike the deep greens of summer, the winter garden looks calm and pale.&lt;/p&gt;
+&lt;h2&gt;Colors that turn to snow and frost&lt;/h2&gt;
+&lt;p&gt;In winter the colors of the plants grow paler, and a texture like snow and frost settles across the garden. With the season garden pack, plants suited to the season fill the spots, so plants that fit winter stand where summer&amp;#x27;s flowering trees once did. Base plants such as moss and bamboo stay through the seasons.&lt;/p&gt;
+&lt;h2&gt;Dew still gathers in the winter garden&lt;/h2&gt;
+&lt;p&gt;Winter doesn&amp;#x27;t stop the garden. Your planted plants keep gathering dew, and the garden grows even while the app is closed. Watching the snow-covered garden while dew gathers is part of winter&amp;#x27;s charm.&lt;/p&gt;
+&lt;h2&gt;When winter passes, a new year begins&lt;/h2&gt;
+&lt;p&gt;When winter turns back to spring, a year changes over. The garden starts fresh then, but the codex and decorations stay as they are. In the freshly started garden you can still look back at the records gathered in past seasons.&lt;/p&gt;
+&lt;h2&gt;Common questions&lt;/h2&gt;
+&lt;h3&gt;How does the garden change in winter?&lt;/h3&gt;
+&lt;p&gt;Its colors grow pale toward snow and frost, and plants suited to the season fill the spots.&lt;/p&gt;
+&lt;h3&gt;Does the garden still grow in winter?&lt;/h3&gt;
+&lt;p&gt;Yes. Even in winter your planted plants gather dew, and the garden grows while the app is closed.&lt;/p&gt;
+&lt;h3&gt;What kind of game is Moss Garden?&lt;/h3&gt;
+&lt;p&gt;Moss Garden is an idle game for iOS. Grow plants in your garden and collect dew as you go.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://mossgarden.ipe.rest/journal/the-shop-button/</id>
 <title>The shop button at the lower right of the garden screen</title>

@@ -4,10 +4,32 @@
 <id>https://mossgarden.ipe.rest/ko/journal/</id>
 <title>제작 저널 — 이끼정원 (Moss Garden)</title>
 <subtitle>이끼정원을 만드는 이야기를 하루에 한 편씩 올립니다.</subtitle>
-<updated>2026-12-14T17:47:00+09:00</updated>
+<updated>2026-12-15T13:54:00+09:00</updated>
 <link rel="self" type="application/atom+xml" href="https://mossgarden.ipe.rest/ko/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/ko/journal/"/>
 <author><name>ipe()</name></author>
+<entry>
+<id>https://mossgarden.ipe.rest/ko/journal/winter-in-the-garden/</id>
+<title>겨울 정원에 눈이 내립니다</title>
+<link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/ko/journal/winter-in-the-garden/"/>
+<published>2026-12-15T13:54:00+09:00</published>
+<updated>2026-12-15T13:54:00+09:00</updated>
+<summary>겨울이 되면 정원의 색이 눈과 서리로 바뀝니다. 계절이 한 바퀴 돌아 다시 봄이 오면 나이테가 하나 생기고, 정원은 새로 시작합니다.</summary>
+<content type="html">&lt;p&gt;정원에도 계절이 있습니다. 봄, 여름, 가을을 지나 겨울이 오면 정원의 빛과 색이 눈과 서리 쪽으로 기웁니다. 여름의 짙은 초록과 달리, 겨울 정원은 차분하고 옅은 색으로 보입니다.&lt;/p&gt;
+&lt;h2&gt;눈과 서리로 바뀌는 색&lt;/h2&gt;
+&lt;p&gt;겨울에는 식물의 색이 한층 옅어지고, 정원 곳곳에 눈과 서리 같은 결이 깔립니다. 계절 정원 팩이 있으면 계절에 맞는 식물이 자리를 채워, 여름에 피던 꽃나무 자리에 겨울에 어울리는 식물이 섭니다. 이끼와 대나무 같은 바탕 식물은 계절을 타지 않고 그대로 남습니다.&lt;/p&gt;
+&lt;h2&gt;겨울 정원에서도 이슬은 모입니다&lt;/h2&gt;
+&lt;p&gt;겨울이라고 정원이 멈추지는 않습니다. 심어 둔 식물은 계속 이슬을 모으고, 앱을 닫아 둔 동안에도 정원은 자랍니다. 눈 덮인 정원을 바라보며 이슬을 모으는 것도 겨울의 재미입니다.&lt;/p&gt;
+&lt;h2&gt;겨울이 지나면 새해가 시작됩니다&lt;/h2&gt;
+&lt;p&gt;겨울에서 다시 봄으로 넘어가면 한 해가 바뀝니다. 이때 정원은 새로 시작하지만 도감과 장식은 그대로 남습니다. 새로 시작한 정원에서도 지난 계절에 모은 기록을 다시 볼 수 있습니다.&lt;/p&gt;
+&lt;h2&gt;자주 묻는 질문&lt;/h2&gt;
+&lt;h3&gt;겨울에는 정원이 어떻게 바뀌나요?&lt;/h3&gt;
+&lt;p&gt;색이 눈과 서리 쪽으로 옅어지고, 계절에 맞는 식물이 자리를 채웁니다.&lt;/p&gt;
+&lt;h3&gt;겨울에도 정원이 자라나요?&lt;/h3&gt;
+&lt;p&gt;네. 겨울에도 심어 둔 식물이 이슬을 모으고, 앱을 닫아 둔 동안에도 정원은 자랍니다.&lt;/p&gt;
+&lt;h3&gt;이끼정원은 어떤 게임인가요?&lt;/h3&gt;
+&lt;p&gt;이끼정원은 iOS용 방치형 게임입니다. 정원에 식물을 심고 키우면서 이슬을 모읍니다.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://mossgarden.ipe.rest/ko/journal/the-shop-button/</id>
 <title>정원 화면 오른쪽 아래의 가게 버튼</title>
