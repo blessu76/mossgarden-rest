@@ -23,6 +23,7 @@ Moss Garden is a single-player idle game by ipe() (https://ipe.rest/). It is in 
 
 Feed: https://mossgarden.ipe.rest/journal/feed.xml (Korean: https://mossgarden.ipe.rest/ko/journal/feed.xml)
 
+- [Reading cost and production in the plant list](https://mossgarden.ipe.rest/journal/reading-the-plant-list/) — 2026-12-18
 - [The pond and the waterside plants in one spot](https://mossgarden.ipe.rest/journal/the-pond-and-waterside-plants/) — 2026-12-17
 - [Placing decorations in the garden, and taking them back](https://mossgarden.ipe.rest/journal/place-your-decorations/) — 2026-12-16
 - [Snow falls on the winter garden](https://mossgarden.ipe.rest/journal/winter-in-the-garden/) — 2026-12-15

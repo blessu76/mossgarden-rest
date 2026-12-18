@@ -4,10 +4,34 @@
 <id>https://mossgarden.ipe.rest/journal/</id>
 <title>Production journal — Moss Garden</title>
 <subtitle>One short story a day about how Moss Garden is made.</subtitle>
-<updated>2026-12-17T15:06:00+09:00</updated>
+<updated>2026-12-18T17:13:00+09:00</updated>
 <link rel="self" type="application/atom+xml" href="https://mossgarden.ipe.rest/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/"/>
 <author><name>ipe()</name></author>
+<entry>
+<id>https://mossgarden.ipe.rest/journal/reading-the-plant-list/</id>
+<title>Reading cost and production in the plant list</title>
+<link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/reading-the-plant-list/"/>
+<published>2026-12-18T17:13:00+09:00</published>
+<updated>2026-12-18T17:13:00+09:00</updated>
+<summary>The plant list shows each plant&#x27;s cost alongside the dew it makes. Compare the two numbers to pick what to plant next.</summary>
+<content type="html">&lt;p&gt;As your garden grows it gets harder to know what to plant. Moss Garden&amp;#x27;s plant list shows two numbers for every plant: the dew it costs to plant, and the dew that plant makes.&lt;/p&gt;
+&lt;h2&gt;Cost and production, two numbers&lt;/h2&gt;
+&lt;p&gt;Each row of the plant list gives the dew it costs to plant that plant and the dew it makes per second. A cheaper plant makes less, and a pricier one makes that much more. Plants you can afford with your current dew show clearly at the top, and plants you can&amp;#x27;t buy yet show their cost faded.&lt;/p&gt;
+&lt;h2&gt;How long it takes to earn back the cost&lt;/h2&gt;
+&lt;p&gt;Divide the cost by the production and you can judge how long a plant takes to pay back its cost. Lining up the numbers in the list tells you roughly when it would break even if you planted it now.&lt;/p&gt;
+&lt;h2&gt;Bonuses add on top&lt;/h2&gt;
+&lt;p&gt;The dew a plant makes also carries the dew you get from watering and the bonuses from seeds and tree rings. So the production shown in the list is a base value, and the dew you actually gather grows by those bonuses.&lt;/p&gt;
+&lt;h2&gt;Take your time choosing&lt;/h2&gt;
+&lt;p&gt;You don&amp;#x27;t have to rush to buy the most expensive plant. Buy plants that fit the dew you have, one at a time, and widen your garden step by step. The list is only a guide to choosing your next plant.&lt;/p&gt;
+&lt;h2&gt;Common questions&lt;/h2&gt;
+&lt;h3&gt;What are the numbers in the plant list?&lt;/h3&gt;
+&lt;p&gt;The dew it costs to plant that plant, and the dew that plant makes per second.&lt;/p&gt;
+&lt;h3&gt;How do plants I can&amp;#x27;t buy yet look?&lt;/h3&gt;
+&lt;p&gt;Their cost appears faded. Plants you can afford with your current dew show clearly at the top.&lt;/p&gt;
+&lt;h3&gt;What kind of game is Moss Garden?&lt;/h3&gt;
+&lt;p&gt;Moss Garden is an idle game for iOS. Grow plants in your garden and collect dew as you go.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://mossgarden.ipe.rest/journal/the-pond-and-waterside-plants/</id>
 <title>The pond and the waterside plants in one spot</title>
