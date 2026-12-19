@@ -4,10 +4,34 @@
 <id>https://mossgarden.ipe.rest/journal/</id>
 <title>Production journal — Moss Garden</title>
 <subtitle>One short story a day about how Moss Garden is made.</subtitle>
-<updated>2026-12-18T17:13:00+09:00</updated>
+<updated>2026-12-19T13:21:00+09:00</updated>
 <link rel="self" type="application/atom+xml" href="https://mossgarden.ipe.rest/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/"/>
 <author><name>ipe()</name></author>
+<entry>
+<id>https://mossgarden.ipe.rest/journal/sky-codex/</id>
+<title>Gathering the sky&#x27;s moments in the codex</title>
+<link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/sky-codex/"/>
+<published>2026-12-19T13:21:00+09:00</published>
+<updated>2026-12-19T13:21:00+09:00</updated>
+<summary>Moss Garden&#x27;s sky codex records the moments that actually appear above the garden — the moon, a sunset, a shooting star. Only a first meeting is kept quietly, and unseen cards never nag.</summary>
+<content type="html">&lt;p&gt;Open the app at night and a moon may be up over the garden, and now and then a shooting star crosses. Moss Garden keeps a place for those sky moments: a sky codex, kept alongside the rest of the codex.&lt;/p&gt;
+&lt;h2&gt;The sky tab in the codex&lt;/h2&gt;
+&lt;p&gt;Besides plants and guests, the codex has one more tab, the sky. It holds thirteen cards: the moon&amp;#x27;s eight phases plus moments such as a sunset, a shooting star, lightning and a storm. Tap a card to see how many times you have met that moment and the day you first met it.&lt;/p&gt;
+&lt;h2&gt;Recorded only when it really shows&lt;/h2&gt;
+&lt;p&gt;The sky codex records a moment only when it actually appears on screen — a moon risen and clearly visible in the night sky, a shooting star passing, lightning flashing inside a storm. A moon dimmed by cloud, or a moment that has not appeared yet, is not counted.&lt;/p&gt;
+&lt;h2&gt;It tells you the first time&lt;/h2&gt;
+&lt;p&gt;The first time you meet a moment, a short notice in the same tone as a first guest — &amp;quot;New sky: Moon&amp;quot; — appears for a moment. Meet it again and only the count rises, silently, with no notice. The point is not to keep popping up and pestering you.&lt;/p&gt;
+&lt;h2&gt;Unseen cards never nag&lt;/h2&gt;
+&lt;p&gt;A card you have not met yet simply reads &amp;quot;Not met yet.&amp;quot; There is no pressure to fill every card, and nothing that pushes you to check in. The sky changes on its own with the season and the hour, so a new moment is there to meet whenever you happen to open the app.&lt;/p&gt;
+&lt;h2&gt;Common questions&lt;/h2&gt;
+&lt;h3&gt;What does the sky codex record?&lt;/h3&gt;
+&lt;p&gt;The moon&amp;#x27;s eight phases and sky moments such as a sunset, a shooting star, lightning and a storm. Only moments that actually appear on screen are recorded.&lt;/p&gt;
+&lt;h3&gt;How do I fill the codex?&lt;/h3&gt;
+&lt;p&gt;Keep the app open when a moment shows — at night, or during a storm. A card you have not met yet shows only &amp;quot;Not met yet.&amp;quot;&lt;/p&gt;
+&lt;h3&gt;What kind of game is Moss Garden?&lt;/h3&gt;
+&lt;p&gt;Moss Garden is an idle game for iOS. Grow plants in your garden and collect dew as you go.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://mossgarden.ipe.rest/journal/reading-the-plant-list/</id>
 <title>Reading cost and production in the plant list</title>
