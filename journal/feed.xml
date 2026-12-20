@@ -4,10 +4,34 @@
 <id>https://mossgarden.ipe.rest/journal/</id>
 <title>Production journal — Moss Garden</title>
 <subtitle>One short story a day about how Moss Garden is made.</subtitle>
-<updated>2026-12-19T13:21:00+09:00</updated>
+<updated>2026-12-20T15:13:00+09:00</updated>
 <link rel="self" type="application/atom+xml" href="https://mossgarden.ipe.rest/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/"/>
 <author><name>ipe()</name></author>
+<entry>
+<id>https://mossgarden.ipe.rest/journal/shooting-star-wish/</id>
+<title>How to wish on a shooting star</title>
+<link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/shooting-star-wish/"/>
+<published>2026-12-20T15:13:00+09:00</published>
+<updated>2026-12-20T15:13:00+09:00</updated>
+<summary>In Moss Garden you can wish on a shooting star by tapping where it crosses the night sky. You can wish only while wishes remain for the day, and once they run out a tap waters the garden as usual.</summary>
+<content type="html">&lt;p&gt;As you watch the garden at night, a shooting star crosses now and then. In Moss Garden you can wish on it by tapping the spot where it passes. Make a wish and the starlight flickers once, and you receive dew.&lt;/p&gt;
+&lt;h2&gt;Tap while the star crosses&lt;/h2&gt;
+&lt;p&gt;A shooting star appears briefly on a clear night and then is gone. Tap the spot where it passes to make one wish on that star. The star still answers at its last spot for a moment after it has gone, so you don&amp;#x27;t have to worry about missing it while you reach out.&lt;/p&gt;
+&lt;h2&gt;Only while wishes remain for the day&lt;/h2&gt;
+&lt;p&gt;You can make up to three wishes a day. You can wish only while wishes remain for that day, and once you have used all three, tapping a shooting star waters the garden as usual. There is no penalty for using them up — just water the garden as you always do.&lt;/p&gt;
+&lt;h2&gt;A wish gives you dew&lt;/h2&gt;
+&lt;p&gt;A wish gives you dew worth one minute of your current production. It isn&amp;#x27;t a huge reward, but if you sit a while and meet a few shooting stars, you can fill the day&amp;#x27;s wishes. The dew you receive builds up like the dew you get from watering.&lt;/p&gt;
+&lt;h2&gt;The codex keeps a wish count&lt;/h2&gt;
+&lt;p&gt;The shooting star card in the sky codex reads &amp;quot;Wishes: n,&amp;quot; which adds up the wishes you have made so far. How many you have left today shows in the notice that appears when you wish. Make your last wish of the day and it tells you, &amp;quot;You can wish again tomorrow.&amp;quot;&lt;/p&gt;
+&lt;h2&gt;Common questions&lt;/h2&gt;
+&lt;h3&gt;How do I wish on a shooting star?&lt;/h3&gt;
+&lt;p&gt;On a clear night, tap the spot where a shooting star passes to make a wish. The starlight flickers and you receive dew worth one minute of your current production.&lt;/p&gt;
+&lt;h3&gt;How many wishes can I make?&lt;/h3&gt;
+&lt;p&gt;Up to three a day. You can wish only while wishes remain for the day, and once they run out, tapping a shooting star waters the garden as usual.&lt;/p&gt;
+&lt;h3&gt;What kind of game is Moss Garden?&lt;/h3&gt;
+&lt;p&gt;Moss Garden is an idle game for iOS. Grow plants in your garden and collect dew as you go.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://mossgarden.ipe.rest/journal/sky-codex/</id>
 <title>Gathering the sky&#x27;s moments in the codex</title>
