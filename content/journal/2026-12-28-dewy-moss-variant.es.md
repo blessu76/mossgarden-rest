@@ -1,7 +1,7 @@
 ---
 title: "La planta que a veces brota con rocío"
 description: "En Moss Garden, una planta que colocas tiene una pequeña probabilidad de volverse una planta con rocío. Una planta con rocío produce algo más de rocío y enciende una estrella de rocío en tu códice."
-copy_review: iris 2026-12-22
+copy_review: iris 2026-12-24
 ---
 Cuando plantas una nueva en el jardín, de vez en cuando brota con rocío perlado en las hojas. En Moss Garden, la variante "con rocío" se decide por una pequeña probabilidad en el momento de plantarla, y esa planta produce algo más de rocío que las demás.
 

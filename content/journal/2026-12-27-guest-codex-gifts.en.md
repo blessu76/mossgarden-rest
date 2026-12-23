@@ -1,7 +1,7 @@
 ---
 title: "Codex gifts that open as you meet more guests"
-description: "In Moss Garden's guest codex, the more species you meet, the more gifts open up. Meet 3 species for the Glow Ring, 7 for the Firefly Jar, and 11 for the Moon Stone."
-copy_review: iris 2026-12-22
+description: "In Moss Garden's guest codex, the more species you meet, the more gifts open up. Meet 3 species for the Glow ring, 7 for the Firefly jar, and 11 for the Moon stone."
+copy_review: iris 2026-12-24
 ---
 Every guest that visits your garden is recorded in the guest codex one by one. In Moss Garden, the guest codex opens a gift you can place in the garden as the number of species you have met grows. Common guest or rare guest, each species you meet for the first time fills the codex.
 
@@ -11,29 +11,29 @@ Open the "Guests" tab on the codex screen and the guests you have met so far and
 
 ## A gift every few species
 
-A codex gift opens each time the number of species you have met reaches a threshold. Among the fourteen guest species, meeting three opens the first gift, seven the second, and eleven the third. A threshold you have not reached yet tells you "meet this many species to open".
+A codex gift opens each time the number of species you have met reaches a threshold. Among the twenty-three guest species, special guests included, meeting three opens the first gift, seven the second, and eleven the third. A threshold you have not reached yet tells you "meet this many species to open".
 
 ## The three gifts that open
 
 The gift that opens at each threshold is a decoration you place in the garden.
 
-- Glow Ring — 3 guest species
-- Firefly Jar — 7 guest species
-- Moon Stone — 11 guest species
+- Glow ring — 3 guest species
+- Firefly jar — 7 guest species
+- Moon stone — 11 guest species
 
 All three are just for show, so they have no effect on dew or production.
 
 ## Rare forms are recorded too
 
-Even the same guest is recorded separately in the codex if it comes as a golden or white form. Rare variants are two slots per species, so fourteen guest species means twenty-eight rare slots. A guest that arrives in a rare form stays a little longer, giving you a moment to gaze at it.
+Even the same guest is recorded separately in the codex if it comes as a golden or white form. Rare variants are two slots per species, so twenty-three guest species means forty-six rare slots. A guest that arrives in a rare form stays a little longer, giving you a moment to gaze at it.
 
 ## Common questions
 
 ### How do guest codex gifts open?
-They open when the number of guest species you have met reaches a threshold. 3 species opens the Glow Ring, 7 the Firefly Jar, and 11 the Moon Stone.
+They open when the number of guest species you have met reaches a threshold. 3 species opens the Glow ring, 7 the Firefly jar, and 11 the Moon stone.
 
 ### How are rare guests recorded?
-Even the same species is recorded separately in the codex if it comes as a golden or white form. Fourteen guest species means twenty-eight rare slots.
+Even the same species is recorded separately in the codex if it comes as a golden or white form. Twenty-three guest species means forty-six rare slots.
 
 ### What kind of game is Moss Garden?
 Moss Garden is an idle game for iOS. Grow plants in your garden and collect dew as you go.

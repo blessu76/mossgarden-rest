@@ -1,7 +1,7 @@
 ---
 title: "Bazen çiy tutmuş doğan bitki"
 description: "Moss Garden'da diktiğin bir bitki küçük bir olasılıkla çiy tutmuş bir bitki olur. Çiy tutmuş bitki biraz daha fazla çiy üretir ve kodeksinde bir çiy yıldızı yakar."
-copy_review: iris 2026-12-22
+copy_review: iris 2026-12-24
 ---
 Bahçeye yeni bir tane diktiğinde, arada bir yapraklarında çiy tutmuş hâlde büyür. Moss Garden'da "çiy tutmuş" varyant, diktiğin an küçük bir olasılıkla belirlenir ve o bitki diğerlerinden biraz daha fazla çiy üretir.
 

@@ -1,7 +1,7 @@
 ---
 title: "A planta que às vezes brota coberta de orvalho"
 description: "No Moss Garden, uma planta que você coloca tem uma pequena chance de virar uma planta com orvalho. Ela produz um pouco mais de orvalho e acende uma estrela de orvalho no seu códice."
-copy_review: iris 2026-12-22
+copy_review: iris 2026-12-24
 ---
 Quando você planta uma nova no jardim, de vez em quando ela brota com orvalho perlando as folhas. No Moss Garden, a variante "com orvalho" é decidida por uma pequena chance no momento em que você a planta, e essa planta produz um pouco mais de orvalho que as outras.
 

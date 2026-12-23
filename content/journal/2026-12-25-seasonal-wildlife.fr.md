@@ -23,7 +23,7 @@ Plus le jardin est rempli, plus les animaux viennent. Plus vous avez de variét�
 
 ## Ils restent un instant, puis repartent
 
-Quatre animaux au maximum séjournent dans le jardin en même temps. Ils ne s'attardent pas : ils passent un instant et repartent. Les oiseaux migrateurs ne passent que le jour et seulement quand il ne pleut pas et que le vent n'est pas fort. Ces hôtes ne sont qu'un effet visuel, ils ne sont donc pas sauvegardés.
+Quatre animaux au maximum séjournent dans le jardin en même temps. Ils ne s'attardent pas : ils passent un instant et repartent. Les oiseaux migrateurs ne passent que le jour et seulement quand il ne pleut pas et que le vent n'est pas fort. Les visiteurs venus sont consignés dans le codex des visiteurs, mais ils n'influent ni sur la rosée ni sur la production.
 
 ## Questions fréquentes (Q&A)
 

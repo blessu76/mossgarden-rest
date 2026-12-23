@@ -1,7 +1,7 @@
 ---
 title: "Cây đôi khi mọc lên với sương đọng trên lá"
 description: "Trong Moss Garden, cây bạn trồng có chút cơ hội trở thành cây đọng sương. Cây đọng sương tạo ra sương nhiều hơn một chút và thắp sáng một ngôi sao sương trong sổ tay."
-copy_review: iris 2026-12-22
+copy_review: iris 2026-12-24
 ---
 Khi bạn trồng một cây mới trong vườn, đôi khi nó mọc lên với sương đọng trên lá. Trong Moss Garden, biến thể "đọng sương" được định đoạt bằng một chút cơ hội ngay lúc bạn trồng, và cây đó tạo ra sương nhiều hơn các cây khác một chút.
 

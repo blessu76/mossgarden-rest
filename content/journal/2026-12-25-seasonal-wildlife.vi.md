@@ -23,7 +23,7 @@ Vườn càng đầy thì càng nhiều loài vật đến. Bạn càng có nhi�
 
 ## Ghé một lát rồi đi
 
-Cùng lúc, nhiều nhất bốn con vật ở lại trong vườn. Chúng không ở lâu, chỉ ghé chốc lát rồi đi. Chim di trú chỉ bay qua vào ban ngày và chỉ khi trời không mưa và gió không mạnh. Những vị khách này chỉ là hình ảnh để ngắm, nên không được lưu lại.
+Cùng lúc, nhiều nhất bốn con vật ở lại trong vườn. Chúng không ở lâu, chỉ ghé chốc lát rồi đi. Chim di trú chỉ bay qua vào ban ngày và chỉ khi trời không mưa và gió không mạnh. Những vị khách ghé thăm được ghi vào sổ tay khách, nhưng không ảnh hưởng đến sương hay sản lượng.
 
 ## Câu hỏi thường gặp (Q&A)
 

@@ -23,7 +23,7 @@ Semakin penuh taman, semakin banyak hewan yang datang. Semakin banyak jenis tana
 
 ## Mampir sebentar lalu pergi
 
-Paling banyak empat hewan tinggal di taman pada satu waktu. Mereka tidak lama menetap; hanya mampir sebentar lalu pergi. Burung migran lewat hanya pada siang hari dan hanya saat tidak hujan serta angin tidak kencang. Tamu ini hanya efek visual, jadi tidak disimpan.
+Paling banyak empat hewan tinggal di taman pada satu waktu. Mereka tidak lama menetap; hanya mampir sebentar lalu pergi. Burung migran lewat hanya pada siang hari dan hanya saat tidak hujan serta angin tidak kencang. Tamu yang datang tercatat di kodeks tamu, tetapi tidak memengaruhi embun maupun produksi.
 
 ## Pertanyaan umum (Q&A)
 

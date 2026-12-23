@@ -23,7 +23,7 @@ The fuller the garden, the more animals come. The more kinds of plants you have 
 
 ## They stay a moment, then leave
 
-At most four animals stay in the garden at once. They do not linger long; they drop in briefly and go. Migratory birds pass by only in the daytime and only when it is not raining and the wind is not strong. These guests are there just for show, so they are not saved.
+At most four animals stay in the garden at once. They do not linger long; they drop in briefly and go. Migratory birds pass by only in the daytime and only when it is not raining and the wind is not strong. Visiting guests are recorded in the guest codex, but they do not affect dew or production.
 
 ## Common questions
 

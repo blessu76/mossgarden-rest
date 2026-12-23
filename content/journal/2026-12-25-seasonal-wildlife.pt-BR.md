@@ -23,7 +23,7 @@ Quanto mais cheio o jardim, mais animais vêm. Quanto mais tipos de plantas voc�
 
 ## Ficam um instante e vão embora
 
-No máximo quatro animais permanecem no jardim ao mesmo tempo. Eles não demoram muito; passam um instante e vão embora. As aves migratórias passam só de dia e só quando não chove e o vento não está forte. Esses visitantes são só um efeito visual, então não são salvos.
+No máximo quatro animais permanecem no jardim ao mesmo tempo. Eles não demoram muito; passam um instante e vão embora. As aves migratórias passam só de dia e só quando não chove e o vento não está forte. As visitas que chegam ficam registradas no códice de visitantes, mas não afetam o orvalho nem a produção.
 
 ## Perguntas frequentes (Q&A)
 

@@ -1,7 +1,7 @@
 ---
 title: "Tanaman yang kadang tumbuh berembun"
 description: "Di Moss Garden, tanaman yang kamu letakkan punya peluang kecil menjadi tanaman berembun. Tanaman berembun menghasilkan sedikit lebih banyak embun, dan menyalakan bintang embun di kodeksmu."
-copy_review: iris 2026-12-22
+copy_review: iris 2026-12-24
 ---
 Saat kamu menanam satu yang baru di taman, sesekali ia tumbuh dengan embun menetes di daunnya. Di Moss Garden, variasi "berembun" ditentukan oleh peluang kecil saat kamu menanamnya, dan tanaman itu menghasilkan sedikit lebih banyak embun daripada yang lain.
 

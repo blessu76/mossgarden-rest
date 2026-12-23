@@ -1,7 +1,7 @@
 ---
 title: "The plant that sometimes sprouts holding dew"
 description: "In Moss Garden, a plant you set down has a small chance to become a dewy one. A dewy plant makes a little more dew, and it lights up a dew star in your codex."
-copy_review: iris 2026-12-22
+copy_review: iris 2026-12-24
 ---
 When you plant a new one in the garden, now and then it comes up with dew beading on its leaves. In Moss Garden, the "dewy" variant is decided by a small chance the moment you plant it, and that plant makes a little more dew than the others.
 

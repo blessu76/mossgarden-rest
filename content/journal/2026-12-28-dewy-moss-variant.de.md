@@ -1,9 +1,9 @@
 ---
 title: "Die Pflanze, die manchmal mit Tau geboren wird"
 description: "In Moss Garden wird eine gesetzte Pflanze mit kleiner Chance zu einer tauigen Pflanze. Sie produziert etwas mehr Tau und lässt im Kodex einen Taustern aufleuchten."
-copy_review: iris 2026-12-22
+copy_review: iris 2026-12-24
 ---
-Wenn du eine neue Pflanze in den Garten setzt, kommt sie mitunter mit Tau auf den Blättern hoch. In Moss Garden entscheidet sich die „tauige" Variante im Moment des Setzens durch eine kleine Chance, und diese Pflanze produziert etwas mehr Tau als die anderen.
+Wenn du eine neue Pflanze in den Garten setzt, kommt sie mitunter mit Tau auf den Blättern hoch. In Moss Garden entscheidet sich die „tauige“ Variante im Moment des Setzens durch eine kleine Chance, und diese Pflanze produziert etwas mehr Tau als die anderen.
 
 ## Beim Setzen entschieden
 
@@ -15,7 +15,7 @@ Eine einzelne tauige Pflanze produziert zusätzlich die Hälfte ihrer eigenen Pr
 
 ## Ein Taustern leuchtet im Kodex auf
 
-Wenn du deine erste tauige Pflanze triffst, leuchtet im Kodex ein „Taustern" dieser Pflanze auf. Tausterne gibt es getrennt für jede Pflanzenart, je mehr Arten, bei denen du eine tauige Pflanze triffst, desto mehr füllt sich. Der Kodex merkt sich die höchste Zahl tauiger Pflanzen dieser Art, die du auf einmal hattest, der Taustern verschwindet also auch beim Jahreszeitenwechsel nicht.
+Wenn du deine erste tauige Pflanze triffst, leuchtet im Kodex ein „Taustern“ dieser Pflanze auf. Tausterne gibt es getrennt für jede Pflanzenart, je mehr Arten, bei denen du eine tauige Pflanze triffst, desto mehr füllt sich. Der Kodex merkt sich die höchste Zahl tauiger Pflanzen dieser Art, die du auf einmal hattest, der Taustern verschwindet also auch beim Jahreszeitenwechsel nicht.
 
 ## Eine neue Jahreszeit beginnt von vorn
 

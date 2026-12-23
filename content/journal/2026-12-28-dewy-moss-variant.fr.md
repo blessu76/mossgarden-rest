@@ -1,7 +1,7 @@
 ---
 title: "La plante qui germe parfois couverte de rosée"
 description: "Dans Moss Garden, une plante que vous posez a une petite chance de devenir une plante rosée. Une plante rosée produit un peu plus de rosée et allume une étoile de rosée dans votre codex."
-copy_review: iris 2026-12-22
+copy_review: iris 2026-12-24
 ---
 Quand vous en plantez une nouvelle dans le jardin, il arrive qu'elle germe avec de la rosée perlant sur ses feuilles. Dans Moss Garden, la variante « rosée » est décidée par une petite chance au moment où vous la plantez, et cette plante produit un peu plus de rosée que les autres.
 

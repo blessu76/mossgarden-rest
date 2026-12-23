@@ -23,7 +23,7 @@ Je voller der Garten, desto mehr Tiere kommen. Je mehr Pflanzenarten du hast und
 
 ## Sie bleiben einen Moment, dann gehen sie
 
-Höchstens vier Tiere halten sich gleichzeitig im Garten auf. Sie bleiben nicht lange; sie schauen kurz vorbei und gehen. Zugvögel ziehen nur tagsüber und nur, wenn es nicht regnet und der Wind nicht stark ist. Diese Gäste sind nur ein Schauspiel, sie werden nicht gespeichert.
+Höchstens vier Tiere halten sich gleichzeitig im Garten auf. Sie bleiben nicht lange; sie schauen kurz vorbei und gehen. Zugvögel ziehen nur tagsüber und nur, wenn es nicht regnet und der Wind nicht stark ist. Besuchende Gäste werden im Gästekodex festgehalten, beeinflussen aber weder Tau noch Produktion.
 
 ## Häufige Fragen (Q&A)
 

@@ -23,7 +23,7 @@ Bahçe doldukça gelen hayvan sayısı artar. Sahip olduğun bitki çeşidi artt
 
 ## Kısa bir an kalıp giderler
 
-Bahçede aynı anda en fazla dört hayvan kalır. Uzun kalmazlar; kısa bir uğrayıp giderler. Göçmen kuşlar yalnızca gündüz ve yalnızca yağmur yağmadığında ve rüzgâr güçlü olmadığında geçer. Bu konuklar yalnızca seyirlik bir gösteridir, bu yüzden kaydedilmez.
+Bahçede aynı anda en fazla dört hayvan kalır. Uzun kalmazlar; kısa bir uğrayıp giderler. Göçmen kuşlar yalnızca gündüz ve yalnızca yağmur yağmadığında ve rüzgâr güçlü olmadığında geçer. Uğrayan konuklar konuk kodeksine kaydedilir, ama çiye ya da üretime etki etmez.
 
 ## Sık sorulan sorular (Q&A)
 

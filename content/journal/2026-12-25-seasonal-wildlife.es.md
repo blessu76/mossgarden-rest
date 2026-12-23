@@ -23,7 +23,7 @@ Cuanto más lleno está el jardín, más animales llegan. Cuantas más clases de
 
 ## Se quedan un momento y se van
 
-Como mucho, cuatro animales permanecen en el jardín a la vez. No se quedan mucho rato; pasan un momento y se van. Las aves migratorias pasan solo de día y solo cuando no llueve y el viento no es fuerte. Estos huéspedes son solo un efecto visual, así que no se guardan.
+Como mucho, cuatro animales permanecen en el jardín a la vez. No se quedan mucho rato; pasan un momento y se van. Las aves migratorias pasan solo de día y solo cuando no llueve y el viento no es fuerte. Las visitas que llegan quedan registradas en el códice de visitantes, pero no afectan al rocío ni a la producción.
 
 ## Preguntas frecuentes (Q&A)
 
