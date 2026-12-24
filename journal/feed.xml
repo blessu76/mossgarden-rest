@@ -4,10 +4,36 @@
 <id>https://mossgarden.ipe.rest/journal/</id>
 <title>Production journal — Moss Garden</title>
 <subtitle>One short story a day about how Moss Garden is made.</subtitle>
-<updated>2026-12-23T16:36:00+09:00</updated>
+<updated>2026-12-24T15:59:00+09:00</updated>
 <link rel="self" type="application/atom+xml" href="https://mossgarden.ipe.rest/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/"/>
 <author><name>ipe()</name></author>
+<entry>
+<id>https://mossgarden.ipe.rest/journal/icloud-garden-sync/</id>
+<title>One garden on your iPhone and iPad</title>
+<link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/icloud-garden-sync/"/>
+<published>2026-12-24T15:59:00+09:00</published>
+<updated>2026-12-24T15:59:00+09:00</updated>
+<summary>Devices signed in with the same Apple ID carry one garden on through iCloud. When they merge, the more advanced side wins and nothing shrinks.</summary>
+<content type="html">&lt;p&gt;Sometimes you want to see the garden you grew on your iPhone on your iPad too. Moss Garden carries a garden on between devices signed in with the same Apple ID through iCloud. A garden you plant and grow on one device continues on the other.&lt;/p&gt;
+&lt;h2&gt;Between devices with the same Apple ID&lt;/h2&gt;
+&lt;p&gt;iCloud carries the garden between devices signed in with the same Apple ID. Plants you set on your iPhone and dew you gathered appear on your iPad, and the other way around too. Whichever device you open, you carry on from the garden you have right now.&lt;/p&gt;
+&lt;h2&gt;How they merge&lt;/h2&gt;
+&lt;p&gt;When two devices&amp;#x27; gardens merge, the rule is &amp;quot;the more advanced side, the largest value, and both combined.&amp;quot; Lifetime dew, codex, tree rings, and guest visits keep the larger value, while decorations and the tree-ring album combine both. Plant names follow whichever was renamed later. Either way, merging never shrinks anything.&lt;/p&gt;
+&lt;h2&gt;Settings come along too&lt;/h2&gt;
+&lt;p&gt;It isn&amp;#x27;t only the garden — six settings come along as well: haptics, sound, volume, language, theme, and reduce lightning flashing. A setting you change on one device carries on to the other.&lt;/p&gt;
+&lt;h2&gt;A new device waits a moment&lt;/h2&gt;
+&lt;p&gt;A freshly installed device waits a moment until it has first downloaded the other device&amp;#x27;s garden. This keeps an empty garden from overwriting the other device&amp;#x27;s progress. Wait a little and the other device&amp;#x27;s garden downloads as it is and carries on.&lt;/p&gt;
+&lt;h2&gt;If you don&amp;#x27;t use iCloud&lt;/h2&gt;
+&lt;p&gt;If you don&amp;#x27;t use iCloud, nothing changes. The garden stays saved on the device and carries on just as before. Turn iCloud on and from then on the devices carry the garden on between them.&lt;/p&gt;
+&lt;h2&gt;Common questions&lt;/h2&gt;
+&lt;h3&gt;Can I use the same garden on my iPhone and iPad?&lt;/h3&gt;
+&lt;p&gt;Yes. Devices signed in with the same Apple ID carry one garden on through iCloud.&lt;/p&gt;
+&lt;h3&gt;Does anything shrink when devices merge their gardens?&lt;/h3&gt;
+&lt;p&gt;No. Lifetime dew, codex, tree rings, and guest visits keep the larger value, decorations and the tree-ring album combine, and plant names follow whichever was renamed later.&lt;/p&gt;
+&lt;h3&gt;What kind of game is Moss Garden?&lt;/h3&gt;
+&lt;p&gt;Moss Garden is an idle game for iOS. Grow plants in your garden and collect dew as you go.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://mossgarden.ipe.rest/journal/season-starter-gift/</id>
 <title>A starter gift when you change seasons</title>

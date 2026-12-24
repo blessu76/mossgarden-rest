@@ -23,6 +23,7 @@ Moss Garden is a single-player idle game by ipe() (https://ipe.rest/). It is in 
 
 Feed: https://mossgarden.ipe.rest/journal/feed.xml (Korean: https://mossgarden.ipe.rest/ko/journal/feed.xml)
 
+- [One garden on your iPhone and iPad](https://mossgarden.ipe.rest/journal/icloud-garden-sync/) — 2026-12-24
 - [A starter gift when you change seasons](https://mossgarden.ipe.rest/journal/season-starter-gift/) — 2026-12-23
 - [Codex stars unlock a signpost, a cairn and the Milky Way](https://mossgarden.ipe.rest/journal/codex-star-rewards/) — 2026-12-22
 - [Bring your local weather into the garden](https://mossgarden.ipe.rest/journal/local-weather-in-the-garden/) — 2026-12-21
