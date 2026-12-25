@@ -4,10 +4,36 @@
 <id>https://mossgarden.ipe.rest/ko/journal/</id>
 <title>제작 저널 — 이끼정원 (Moss Garden)</title>
 <subtitle>이끼정원을 만드는 이야기를 하루에 한 편씩 올립니다.</subtitle>
-<updated>2026-12-24T15:59:00+09:00</updated>
+<updated>2026-12-25T17:54:00+09:00</updated>
 <link rel="self" type="application/atom+xml" href="https://mossgarden.ipe.rest/ko/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/ko/journal/"/>
 <author><name>ipe()</name></author>
+<entry>
+<id>https://mossgarden.ipe.rest/ko/journal/seasonal-wildlife/</id>
+<title>계절마다 정원을 찾는 동물들</title>
+<link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/ko/journal/seasonal-wildlife/"/>
+<published>2026-12-25T17:54:00+09:00</published>
+<updated>2026-12-25T17:54:00+09:00</updated>
+<summary>이끼정원에는 계절에 따라 다른 동물이 찾아옵니다. 봄·여름·가을·겨울에 오는 새와 땅 동물, 그리고 찾아오지 않는 동물들을 정리했습니다.</summary>
+<content type="html">&lt;p&gt;정원을 가꾸다 보면 어느새 작은 손님이 앉아 있습니다. 이끼정원에 찾아오는 동물은 계절에 따라 달라집니다. 같은 자리라도 봄에 오는 새와 겨울에 오는 새가 다릅니다.&lt;/p&gt;
+&lt;h2&gt;계절마다 달라지는 손님&lt;/h2&gt;
+&lt;p&gt;봄에는 동박새와 참새가 찾아옵니다. 여름에는 참새가 남아 있고, 가을이 되면 딱새와 참새가 옵니다. 겨울에는 박새가 옵니다. 새들은 나뭇가지에 잠깐 앉았다가 날아갑니다.&lt;/p&gt;
+&lt;h2&gt;땅으로 내려오는 동물&lt;/h2&gt;
+&lt;p&gt;땅 가까이로 내려오는 동물도 계절을 따라 바뀝니다. 봄에는 산토끼가, 여름에는 청개구리가, 가을에는 다람쥐가 찾아옵니다. 겨울에는 흰 겨울 토끼가 옵니다.&lt;/p&gt;
+&lt;h2&gt;겨울에는 보이지 않는 동물&lt;/h2&gt;
+&lt;p&gt;나비와 잠자리, 고추잠자리는 겨울에 오지 않습니다. 연못이 어는 겨울에는 연못의 잉어도 보이지 않습니다. 철새 무리도 계절을 가립니다. 봄에는 제비가, 가을에는 기러기가 지나갑니다.&lt;/p&gt;
+&lt;h2&gt;정원이 채워질수록 더 많이 옵니다&lt;/h2&gt;
+&lt;p&gt;정원이 채워질수록 찾아오는 동물이 늘어납니다. 가진 식물의 종류가 많아지고 놓은 장식이 늘어날수록 더 많은 동물이 찾아옵니다. 나비가 가장 먼저 오고, 땅으로 내려오는 동물은 정원이 꽤 채워진 뒤에야 옵니다.&lt;/p&gt;
+&lt;h2&gt;잠깐 머물다 떠납니다&lt;/h2&gt;
+&lt;p&gt;한 번에 정원에 머무는 동물은 최대 네 마리까지입니다. 동물들은 오래 머물지 않고 잠깐 들렀다 떠납니다. 철새는 낮에만, 비가 오지 않고 바람이 세지 않을 때만 지나갑니다. 찾아온 손님은 손님 도감에 기록되지만, 이슬이나 생산에는 영향을 주지 않습니다.&lt;/p&gt;
+&lt;h2&gt;자주 묻는 질문&lt;/h2&gt;
+&lt;h3&gt;겨울에는 어떤 동물이 오나요?&lt;/h3&gt;
+&lt;p&gt;겨울에는 박새와 흰 겨울 토끼가 찾아옵니다. 나비·잠자리·고추잠자리와 연못의 잉어는 겨울에 오지 않습니다.&lt;/p&gt;
+&lt;h3&gt;정원이 채워지면 동물이 더 오나요?&lt;/h3&gt;
+&lt;p&gt;네. 가진 식물의 종류가 많아지고 놓은 장식이 늘어날수록 더 많은 동물이 찾아옵니다.&lt;/p&gt;
+&lt;h3&gt;이끼정원은 어떤 게임인가요?&lt;/h3&gt;
+&lt;p&gt;이끼정원은 iOS용 방치형 게임입니다. 정원에 식물을 심고 키우면서 이슬을 모읍니다.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://mossgarden.ipe.rest/ko/journal/icloud-garden-sync/</id>
 <title>아이폰과 아이패드, 하나의 정원</title>
