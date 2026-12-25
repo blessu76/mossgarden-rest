@@ -4,8 +4,10 @@ Intro site for **Moss Garden / 이끼정원** (F-027). Static site, GitHub Pages
 
 - Game name / domain / operator live in ONE place: `games.json` (+ root `CNAME` must equal its `domain`).
 - Build: `python3 scripts/build_site.py` — writes the generated pages, sitemap.xml, robots.txt, llms.txt.
-- Green gate before every commit: `bash scripts/check.sh` (kit lock, sources, tests, build up to date, sitemap).
-- Private `ipe_web_kit` is pinned by `vendor/ipe_web_kit.lock`; install with `python3 scripts/kit_lock.py sync --kit ~/Developer/ipe_web_kit`.
+- Green gate before every commit: `bash scripts/check.sh` (kit lock, sources, tests, build up to date, GEO check, sitemap).
+- Steps: 0/6 kit lock (`python3 scripts/kit_lock.py check`), 1/6 sources (`python3 scripts/build_site.py --check`), 2/6 unit tests (`python3 -m unittest discover -s tests -q`), 3/6 build is up to date, 4/6 GEO check (`python3 -m ipe_web_kit.geocheck <build> --host mossgarden.ipe.rest` — h1 · canonical · OG/Twitter · JSON-LD parse · soft 404 · 404 noindex · sitemap + hreflang · noindex leak), 5/6 sitemap (`python3 scripts/check_sitemap.py`), 6/6 journal ops shell syntax (`bash -n ops/*.sh`).
+- Step 3 needs `rsync` (it copies the repo into a temp dir and diffs the generated files).
+- Private `ipe_web_kit` is pinned by `vendor/ipe_web_kit.lock` (tag `v0.10.0`, commit `4130403de186463adea7c4187c73dfcb791ee6ce`); install with `python3 scripts/kit_lock.py sync --kit ~/Developer/ipe_web_kit`.
 - Release notes live only in the app (Settings); the site has no release-notes page or release data gate.
 - Page text: `content/i18n/<lang>.json` and `content/pages/<lang>/{contact,privacy}.md`.
 - Copy is intentionally pre-launch: no store links, release dates, prices, ad or download promises. iOS first — other platforms not mentioned yet.
