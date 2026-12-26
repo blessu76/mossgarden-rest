@@ -23,6 +23,7 @@ Moss Garden is a single-player idle game by ipe() (https://ipe.rest/). It is in 
 
 Feed: https://mossgarden.ipe.rest/journal/feed.xml (Korean: https://mossgarden.ipe.rest/ko/journal/feed.xml)
 
+- [Special guests who come only at the right moment](https://mossgarden.ipe.rest/journal/special-guests-and-their-moments/) — 2026-12-26
 - [The animals that visit the garden each season](https://mossgarden.ipe.rest/journal/seasonal-wildlife/) — 2026-12-25
 - [One garden on your iPhone and iPad](https://mossgarden.ipe.rest/journal/icloud-garden-sync/) — 2026-12-24
 - [A starter gift when you change seasons](https://mossgarden.ipe.rest/journal/season-starter-gift/) — 2026-12-23
