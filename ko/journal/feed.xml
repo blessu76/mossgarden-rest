@@ -4,10 +4,36 @@
 <id>https://mossgarden.ipe.rest/ko/journal/</id>
 <title>제작 저널 — 이끼정원 (Moss Garden)</title>
 <subtitle>이끼정원을 만드는 이야기를 하루에 한 편씩 올립니다.</subtitle>
-<updated>2026-12-26T12:49:00+09:00</updated>
+<updated>2026-12-27T17:28:00+09:00</updated>
 <link rel="self" type="application/atom+xml" href="https://mossgarden.ipe.rest/ko/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/ko/journal/"/>
 <author><name>ipe()</name></author>
+<entry>
+<id>https://mossgarden.ipe.rest/ko/journal/guest-codex-gifts/</id>
+<title>손님을 만날수록 열리는 도감 선물</title>
+<link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/ko/journal/guest-codex-gifts/"/>
+<published>2026-12-27T17:28:00+09:00</published>
+<updated>2026-12-27T17:28:00+09:00</updated>
+<summary>이끼정원 손님 도감은 만난 종이 늘수록 선물을 하나씩 열어 줍니다. 3종에 빛 고리, 7종에 반딧불 병, 11종에 달빛 돌이 열립니다.</summary>
+<content type="html">&lt;p&gt;정원에 다녀간 손님은 손님 도감에 하나씩 기록됩니다. 이끼정원의 손님 도감은 만난 종이 늘어날수록 정원에 놓을 선물을 하나씩 열어 줍니다. 흔한 손님이든 희귀한 손님이든, 처음 만난 종 하나하나가 도감을 채웁니다.&lt;/p&gt;
+&lt;h2&gt;손님 도감에서 보는 것&lt;/h2&gt;
+&lt;p&gt;도감 화면의 「손님」 탭을 열면 지금까지 만난 손님과 아직 만나지 못한 손님이 한자리에 모입니다. 위에는 「손님 몇 종 / 전체 몇 종」이, 그 아래에는 금빛·흰 모습 같은 희귀 변이를 몇 개나 만났는지가 보입니다. 손님 하나를 누르면 몇 번 다녀갔는지도 알 수 있습니다.&lt;/p&gt;
+&lt;h2&gt;몇 종마다 선물이 하나씩&lt;/h2&gt;
+&lt;p&gt;도감 선물은 만난 종 수가 문턱에 닿을 때마다 하나씩 열립니다. 특별 손님까지 손님 스물세 종 가운데 세 종을 만나면 첫 선물이, 일곱 종을 만나면 두 번째가, 열한 종을 만나면 세 번째가 열립니다. 아직 못 채운 문턱은 「몇 종 만나면 열려요」라고 알려 줍니다.&lt;/p&gt;
+&lt;h2&gt;열리는 선물 세 가지&lt;/h2&gt;
+&lt;p&gt;문턱마다 열리는 선물은 정원에 놓는 장식입니다.&lt;/p&gt;
+&lt;ul&gt;&lt;li&gt;빛 고리 — 손님 3종&lt;/li&gt;&lt;li&gt;반딧불 병 — 손님 7종&lt;/li&gt;&lt;li&gt;달빛 돌 — 손님 11종&lt;/li&gt;&lt;/ul&gt;
+&lt;p&gt;셋 다 보기만 하는 장식이라, 이슬이나 생산량에는 아무 영향이 없습니다.&lt;/p&gt;
+&lt;h2&gt;희귀한 모습도 기록됩니다&lt;/h2&gt;
+&lt;p&gt;같은 손님이라도 금빛 모습이나 흰 모습으로 오면 도감에 따로 남습니다. 희귀 변이는 종마다 두 칸이라, 손님 스물세 종이면 희귀 기록은 마흔여섯 칸입니다. 희귀한 모습으로 온 손님은 잠깐 더 머물러, 물끄러미 바라볼 틈을 줍니다.&lt;/p&gt;
+&lt;h2&gt;자주 묻는 질문&lt;/h2&gt;
+&lt;h3&gt;손님 도감 선물은 어떻게 열리나요?&lt;/h3&gt;
+&lt;p&gt;만난 손님 종 수가 문턱에 닿으면 열립니다. 3종에 빛 고리, 7종에 반딧불 병, 11종에 달빛 돌이 열립니다.&lt;/p&gt;
+&lt;h3&gt;희귀한 손님은 어떻게 기록되나요?&lt;/h3&gt;
+&lt;p&gt;같은 종이라도 금빛 모습·흰 모습으로 오면 도감에 따로 남습니다. 손님 스물세 종이면 희귀 기록은 마흔여섯 칸입니다.&lt;/p&gt;
+&lt;h3&gt;이끼정원은 어떤 게임인가요?&lt;/h3&gt;
+&lt;p&gt;이끼정원은 iOS용 방치형 게임입니다. 정원에 식물을 심고 키우면서 이슬을 모읍니다.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://mossgarden.ipe.rest/ko/journal/special-guests-and-their-moments/</id>
 <title>딱 그 순간에만 오는 특별한 손님들</title>
