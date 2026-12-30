@@ -23,6 +23,7 @@ Moss Garden is a single-player idle game by ipe() (https://ipe.rest/). It is in 
 
 Feed: https://mossgarden.ipe.rest/journal/feed.xml (Korean: https://mossgarden.ipe.rest/ko/journal/feed.xml)
 
+- [Rain, typhoons, and lightning passing over the garden](https://mossgarden.ipe.rest/journal/storms-over-the-garden/) — 2026-12-30
 - [The garden keeps growing while you are away](https://mossgarden.ipe.rest/journal/when-you-come-back/) — 2026-12-29
 - [The plant that sometimes sprouts holding dew](https://mossgarden.ipe.rest/journal/dewy-moss-variant/) — 2026-12-28
 - [Codex gifts that open as you meet more guests](https://mossgarden.ipe.rest/journal/guest-codex-gifts/) — 2026-12-27

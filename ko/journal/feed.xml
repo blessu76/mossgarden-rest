@@ -4,10 +4,36 @@
 <id>https://mossgarden.ipe.rest/ko/journal/</id>
 <title>제작 저널 — 이끼정원 (Moss Garden)</title>
 <subtitle>이끼정원을 만드는 이야기를 하루에 한 편씩 올립니다.</subtitle>
-<updated>2026-12-29T13:31:00+09:00</updated>
+<updated>2026-12-30T17:10:00+09:00</updated>
 <link rel="self" type="application/atom+xml" href="https://mossgarden.ipe.rest/ko/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/ko/journal/"/>
 <author><name>ipe()</name></author>
+<entry>
+<id>https://mossgarden.ipe.rest/ko/journal/storms-over-the-garden/</id>
+<title>정원 위로 지나가는 비와 태풍, 번개</title>
+<link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/ko/journal/storms-over-the-garden/"/>
+<published>2026-12-30T17:10:00+09:00</published>
+<updated>2026-12-30T17:10:00+09:00</updated>
+<summary>이끼정원에는 이따금 폭풍이 지나갑니다. 비가 오거나 태풍이 몰아치고, 번개가 치면 잠시 뒤 천둥이 닿습니다.</summary>
+<content type="html">&lt;p&gt;잔잔하던 정원에 갑자기 비가 쏟아질 때가 있습니다. 이끼정원에는 계절과 시간 흐름 위로 이따금 폭풍이 지나갑니다. 정원을 보다 보면 먹구름이 몰려오고, 빗줄기가 내리치고, 번개가 번쩍이기도 합니다.&lt;/p&gt;
+&lt;h2&gt;이따금 찾아오는 폭풍&lt;/h2&gt;
+&lt;p&gt;폭풍은 하루에 여러 번, 정해진 규칙 없이 찾아옵니다. 한 번 오면 몇 분 동안 머물다 서서히 잦아듭니다. 폭풍이 오는지 안 오는지는 미리 알 수 없고, 정원을 보고 있으면 어느새 하늘이 어두워져 있습니다. 설정에서 「내 지역 날씨」를 켜 두면 정원이 스스로 폭풍을 만들지 않고, 내 지역의 실제 날씨를 따릅니다.&lt;/p&gt;
+&lt;h2&gt;비와 태풍&lt;/h2&gt;
+&lt;p&gt;폭풍에는 두 가지가 있습니다. 바람과 함께 쏟아지는 비와, 더 거세게 몰아치는 태풍입니다. 태풍은 대개 비보다 오래 머물고 바람도 더 셉니다. 태풍이 지나갈 때는 정원의 식물이 크게 흔들리고 빗줄기도 비스듬히 기웁니다.&lt;/p&gt;
+&lt;h2&gt;번개와 천둥&lt;/h2&gt;
+&lt;p&gt;폭풍이 오면 번개가 칩니다. 비가 올 때도 치고, 태풍일 때는 더 자주 칩니다. 번개가 번쩍인 뒤 잠시 기다리면 천둥이 뒤늦게 닿습니다. 번개와 천둥 사이의 이 짧은 틈이 폭풍을 더 실감 나게 합니다. 번개가 부담스러우면 설정에서 「번개 깜빡임 줄이기」를 켜 두세요.&lt;/p&gt;
+&lt;h2&gt;겨울에는 눈보라로&lt;/h2&gt;
+&lt;p&gt;겨울 정원에서는 폭풍이 눈보라로 바뀝니다. 눈보라에는 번개도 천둥도 없습니다. 대신 눈이 흩날리고 바람이 세차게 붑니다. 다른 계절의 비·태풍과 달리, 겨울의 폭풍은 천둥 없이 흰 빛으로 정원을 덮습니다.&lt;/p&gt;
+&lt;h2&gt;이슬에는 영향이 없습니다&lt;/h2&gt;
+&lt;p&gt;비가 오든 태풍이 치든 폭풍은 이슬 생산에 아무 영향을 주지 않습니다. 다만 겨울이 아닐 때 번개와 태풍을 만나면 도감의 「하늘」 탭에 그 순간이 기록됩니다. 폭풍 중에는 새와 나비, 땅에 사는 동물들이 잠시 숨고, 연못의 물고기는 그대로 머뭅니다. 비가 오면 개구리나 달팽이가 찾아오기도 합니다.&lt;/p&gt;
+&lt;h2&gt;자주 묻는 질문&lt;/h2&gt;
+&lt;h3&gt;폭풍은 언제 오나요?&lt;/h3&gt;
+&lt;p&gt;폭풍은 정해진 규칙 없이 하루에 여러 번 찾아옵니다. 비와 더 거센 태풍이 있고, 한 번 오면 몇 분 머물다 잦아듭니다.&lt;/p&gt;
+&lt;h3&gt;번개와 천둥은 어떻게 다른가요?&lt;/h3&gt;
+&lt;p&gt;번개가 번쩍인 뒤 잠시 뒤에 천둥이 닿습니다. 겨울의 눈보라에는 번개도 천둥도 없습니다.&lt;/p&gt;
+&lt;h3&gt;이끼정원은 어떤 게임인가요?&lt;/h3&gt;
+&lt;p&gt;이끼정원은 iOS용 방치형 게임입니다. 정원에 식물을 심고 키우면서 이슬을 모읍니다.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://mossgarden.ipe.rest/ko/journal/when-you-come-back/</id>
 <title>자리를 비운 사이에도 정원은 자랍니다</title>

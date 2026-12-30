@@ -4,10 +4,36 @@
 <id>https://mossgarden.ipe.rest/journal/</id>
 <title>Production journal — Moss Garden</title>
 <subtitle>One short story a day about how Moss Garden is made.</subtitle>
-<updated>2026-12-29T13:31:00+09:00</updated>
+<updated>2026-12-30T17:10:00+09:00</updated>
 <link rel="self" type="application/atom+xml" href="https://mossgarden.ipe.rest/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/"/>
 <author><name>ipe()</name></author>
+<entry>
+<id>https://mossgarden.ipe.rest/journal/storms-over-the-garden/</id>
+<title>Rain, typhoons, and lightning passing over the garden</title>
+<link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/storms-over-the-garden/"/>
+<published>2026-12-30T17:10:00+09:00</published>
+<updated>2026-12-30T17:10:00+09:00</updated>
+<summary>Now and then a storm passes over Moss Garden. Rain falls or a typhoon sweeps in, and when lightning strikes, thunder arrives a moment later.</summary>
+<content type="html">&lt;p&gt;Now and then rain suddenly pours over a garden that was calm. In Moss Garden, a storm passes over the flow of the seasons and the hours now and then. As you watch the garden, dark clouds roll in, rain beats down, and lightning flashes at times.&lt;/p&gt;
+&lt;h2&gt;A storm that comes now and then&lt;/h2&gt;
+&lt;p&gt;Storms come several times a day, with no set rule. When one arrives it stays a few minutes, then slowly dies down. You cannot know in advance whether a storm will come, and if you are watching the garden, the sky has already darkened before you notice. If you turn on &amp;quot;Local weather&amp;quot; in the settings, the garden makes no storms of its own and follows the real weather where you are.&lt;/p&gt;
+&lt;h2&gt;Rain and typhoons&lt;/h2&gt;
+&lt;p&gt;There are two kinds of storm: rain that pours down with the wind, and the fiercer typhoon. A typhoon usually stays longer than rain and its wind is stronger. When a typhoon passes, the plants in the garden sway hard and the rain streaks slant across.&lt;/p&gt;
+&lt;h2&gt;Lightning and thunder&lt;/h2&gt;
+&lt;p&gt;When a storm comes, lightning strikes. It strikes in rain too, and more often in a typhoon. After the flash, wait a moment and the thunder arrives belatedly. This short gap between lightning and thunder makes the storm feel more real. If lightning bothers you, turn on &amp;quot;Reduce lightning flashes&amp;quot; in the settings.&lt;/p&gt;
+&lt;h2&gt;In winter it turns to a snowstorm&lt;/h2&gt;
+&lt;p&gt;In a winter garden a storm turns into a snowstorm. A snowstorm has neither lightning nor thunder. Instead the snow swirls and the wind blows hard. Unlike the rain and typhoons of other seasons, a winter storm covers the garden in white, without thunder.&lt;/p&gt;
+&lt;h2&gt;No effect on dew&lt;/h2&gt;
+&lt;p&gt;Whether it rains or a typhoon blows, storms have no effect on dew production. Outside winter, though, meeting lightning or a typhoon records the moment in the &amp;quot;Sky&amp;quot; tab of the codex. During a storm, birds, butterflies and ground animals hide for a while, while the fish in the pond stay put. When it rains, frogs or snails may come by.&lt;/p&gt;
+&lt;h2&gt;Common questions&lt;/h2&gt;
+&lt;h3&gt;When do storms come?&lt;/h3&gt;
+&lt;p&gt;Storms arrive several times a day with no set rule. There is rain and the fiercer typhoon, and when one comes it stays a few minutes and then dies down.&lt;/p&gt;
+&lt;h3&gt;How are lightning and thunder different?&lt;/h3&gt;
+&lt;p&gt;After lightning flashes, thunder arrives a moment later. A winter snowstorm has neither lightning nor thunder.&lt;/p&gt;
+&lt;h3&gt;What kind of game is Moss Garden?&lt;/h3&gt;
+&lt;p&gt;Moss Garden is an idle game for iOS. Grow plants in your garden and collect dew as you go.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://mossgarden.ipe.rest/journal/when-you-come-back/</id>
 <title>The garden keeps growing while you are away</title>
