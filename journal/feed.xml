@@ -4,10 +4,30 @@
 <id>https://mossgarden.ipe.rest/journal/</id>
 <title>Production journal — Moss Garden</title>
 <subtitle>One short story a day about how Moss Garden is made.</subtitle>
-<updated>2026-12-31T13:19:00+09:00</updated>
+<updated>2027-01-01T15:29:00+09:00</updated>
 <link rel="self" type="application/atom+xml" href="https://mossgarden.ipe.rest/journal/feed.xml"/>
 <link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/"/>
 <author><name>ipe()</name></author>
+<entry>
+<id>https://mossgarden.ipe.rest/journal/garden-theme-colors/</id>
+<title>Three dots of color beside each garden theme</title>
+<link rel="alternate" type="text/html" href="https://mossgarden.ipe.rest/journal/garden-theme-colors/"/>
+<published>2027-01-01T15:29:00+09:00</published>
+<updated>2027-01-01T15:29:00+09:00</updated>
+<summary>The dots in the Moss Garden theme list show the background, accent and dew colors. Compare all five themes before picking one.</summary>
+<content type="html">&lt;p&gt;An autumn leaf and a winter sky make very different colors for a button. In Moss Garden, three small dots give you a glimpse of each theme before you choose.&lt;/p&gt;
+&lt;h2&gt;Read the dots from left to right&lt;/h2&gt;
+&lt;p&gt;Open Settings and tap Theme. Spring Sprout and Spring are two separate choices. Summer, Autumn and Winter round out the list. Beside each name, the dots show the background, accent and dew colors in that order.&lt;/p&gt;
+&lt;h2&gt;Try Autumn and Winter&lt;/h2&gt;
+&lt;p&gt;Pick Autumn for orange buttons on a pale apricot background. Switch to Winter for blue buttons against a light blue-gray. You can see the change right away in Settings.&lt;/p&gt;
+&lt;h2&gt;Common questions&lt;/h2&gt;
+&lt;h3&gt;How do I get the original colors back?&lt;/h3&gt;
+&lt;p&gt;Choose Spring Sprout, the default theme.&lt;/p&gt;
+&lt;h3&gt;How do I know which theme I’m using?&lt;/h3&gt;
+&lt;p&gt;Look for the check mark next to its name in the theme list.&lt;/p&gt;
+&lt;h3&gt;What kind of game is Moss Garden?&lt;/h3&gt;
+&lt;p&gt;Moss Garden is an idle game for iOS. Grow plants in your garden and collect dew as you go.&lt;/p&gt;</content>
+</entry>
 <entry>
 <id>https://mossgarden.ipe.rest/journal/choosing-the-garden-language/</id>
 <title>Choosing a language for your garden</title>
